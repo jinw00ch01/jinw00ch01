@@ -61,10 +61,12 @@ On procedurally generated Mars terrain, several rovers start without a map, find
 
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
 
-#### 🤖 [ALFRED — autonomous escort robot for subway stations](https://github.com/sungyu-sung/rokey_alfred)
-A multi-robot escort system that guides passengers to their destination inside a subway station. It supports relay escorts handed over between floors, driving matched to walking pace, and alerts to staff when a hazard is detected. It is made up of patrol and escort driving, vision that detects hazards, a voice kiosk whose screens follow the robot state, a monitoring server, and a bridge between ROS and the web.
+#### 🤖 [ALFRED — autonomous escort robot for subway stations](https://github.com/jinw00ch01/Rokey_4th_Alfred)
+A multi-robot escort system that guides passengers to their destination inside a subway station. It supports relay escorts in which a different robot takes over at the elevator on each floor, driving that tracks the passenger with a marker and matches their walking pace, and emergency responses with staff alerts when a robot on patrol detects a fire, an injured person, or a hazardous object. It is made up of patrol and escort driving, hazard-detection vision built on a depth camera, a multilingual voice kiosk whose screens follow the robot state and which has a mode for visually impaired users, a monitoring dashboard with a 3D view that can also be reached from outside the site, and a bridge between ROS and the web.
 
-`ROS 2` · `Nav2 / AMCL` · `rosbridge` · `WebSocket` · `React + TypeScript` · `C++` · `Python`
+↳ [Original team repository](https://github.com/sungyu-sung/rokey_alfred)
+
+`ROS 2` · `Nav2 / AMCL` · `YOLO` · `ArUco` · `rosbridge` · `WebSocket` · `WebRTC` · `React + TypeScript` · `Flask` · `Supabase`
 
 #### 🎛️ [DR Pendant Studio — robot teach pendant UI demo](https://github.com/jinw00ch01/robot-teaching-pendant-ui)
 A teach pendant UI modeled on the operating flow of industrial robot controllers. One screen covers operation mode switching, servo and emergency-stop interlocks, jogging by coordinate frame, I/O monitoring, and program execution, and controls are restricted according to the safety state.
@@ -198,10 +200,12 @@ A library management system used by both patrons and staff. I designed a relatio
 
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
 
-#### 🤖 [ALFRED — 지하철 자율주행 에스코트 로봇](https://github.com/sungyu-sung/rokey_alfred)
-지하철역에서 승객을 목적지까지 안내하는 다중 로봇 에스코트 시스템입니다. 층을 넘겨 이어받는 릴레이 에스코트, 보행 속도에 맞춘 주행, 위험 상황 감지 시 관리자 알림을 지원합니다. 순찰과 에스코트 주행, 이상 상황을 감지하는 비전, 로봇 상태에 따라 화면이 바뀌는 음성 키오스크, 관제 모니터 서버, ROS와 웹을 잇는 브릿지로 구성됩니다.
+#### 🤖 [ALFRED — 지하철 자율주행 에스코트 로봇](https://github.com/jinw00ch01/Rokey_4th_Alfred)
+지하철역에서 승객을 목적지까지 안내하는 다중 로봇 에스코트 시스템입니다. 층마다 다른 로봇이 엘리베이터에서 이어받는 릴레이 에스코트, 마커로 승객을 추적해 걸음 속도에 맞추는 주행, 순찰 중 화재·부상자·위험물을 감지했을 때의 비상 대응과 관리자 알림을 지원합니다. 순찰과 에스코트 주행, 깊이 카메라 기반 이상 감지 비전, 로봇 상태가 화면을 주도하고 시각장애인 모드를 갖춘 다국어 음성 키오스크, 현장 밖에서도 볼 수 있는 관제 대시보드와 3D 관제 화면, ROS와 웹을 잇는 브릿지로 구성됩니다.
 
-`ROS 2` · `Nav2 / AMCL` · `rosbridge` · `WebSocket` · `React + TypeScript` · `C++` · `Python`
+↳ [원본 팀 저장소](https://github.com/sungyu-sung/rokey_alfred)
+
+`ROS 2` · `Nav2 / AMCL` · `YOLO` · `ArUco` · `rosbridge` · `WebSocket` · `WebRTC` · `React + TypeScript` · `Flask` · `Supabase`
 
 #### 🎛️ [DR Pendant Studio — 로봇 티칭펜던트 UI 데모](https://github.com/jinw00ch01/robot-teaching-pendant-ui)
 산업용 로봇 컨트롤러의 운전 흐름을 참고해 만든 티칭펜던트 UI입니다. 운전 모드 전환, 서보와 비상정지 인터록, 좌표계별 JOG 조작, I/O 모니터링, 프로그램 실행 흐름을 한 화면에서 다루며, 안전 조건에 따라 조작이 제한되도록 구현했습니다.
@@ -335,10 +339,12 @@ A library management system used by both patrons and staff. I designed a relatio
 
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
 
-#### 🤖 [ALFRED — 地铁站自主引导护送机器人](https://github.com/sungyu-sung/rokey_alfred)
-在地铁站内把乘客引导到目的地的多机器人护送系统。支持跨楼层交接的接力护送、配合步行速度的行驶，以及在检测到危险情况时通知管理员。系统由巡逻与护送行驶、检测异常情况的视觉模块、随机器人状态切换画面的语音自助终端、监控服务器，以及连接 ROS 与 Web 的桥接模块组成。
+#### 🤖 [ALFRED — 地铁站自主引导护送机器人](https://github.com/jinw00ch01/Rokey_4th_Alfred)
+在地铁站内把乘客引导到目的地的多机器人护送系统。支持每层由不同机器人在电梯处交接的接力护送、通过标记跟踪乘客并配合其步行速度的行驶，以及巡逻中检测到火灾、伤员或危险物时的应急响应与管理员通知。系统由巡逻与护送行驶、基于深度相机的异常检测视觉模块、由机器人状态驱动画面并带有视障模式的多语言语音自助终端、可从现场之外访问并带有 3D 视图的监控后台，以及连接 ROS 与 Web 的桥接模块组成。
 
-`ROS 2` · `Nav2 / AMCL` · `rosbridge` · `WebSocket` · `React + TypeScript` · `C++` · `Python`
+↳ [原团队仓库](https://github.com/sungyu-sung/rokey_alfred)
+
+`ROS 2` · `Nav2 / AMCL` · `YOLO` · `ArUco` · `rosbridge` · `WebSocket` · `WebRTC` · `React + TypeScript` · `Flask` · `Supabase`
 
 #### 🎛️ [DR Pendant Studio — 机器人示教器 UI 演示](https://github.com/jinw00ch01/robot-teaching-pendant-ui)
 参考工业机器人控制器的操作流程制作的示教器界面。在一个画面中完成运行模式切换、伺服与急停互锁、按坐标系的 JOG 操作、I/O 监控和程序执行流程，并根据安全条件限制操作。
@@ -472,10 +478,12 @@ A library management system used by both patrons and staff. I designed a relatio
 
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
 
-#### 🤖 [ALFRED — 地下鉄駅の自律走行エスコートロボット](https://github.com/sungyu-sung/rokey_alfred)
-地下鉄駅で乗客を目的地まで案内するマルチロボットのエスコートシステムです。フロアをまたいで引き継ぐリレーエスコート、歩く速さに合わせた走行、危険を検知したときの管理者への通知に対応します。巡回とエスコートの走行、異常を検知するビジョン、ロボットの状態に応じて画面が切り替わる音声キオスク、監視サーバー、ROS と Web をつなぐブリッジで構成されています。
+#### 🤖 [ALFRED — 地下鉄駅の自律走行エスコートロボット](https://github.com/jinw00ch01/Rokey_4th_Alfred)
+地下鉄駅で乗客を目的地まで案内するマルチロボットのエスコートシステムです。フロアごとに別のロボットがエレベーターで引き継ぐリレーエスコート、マーカーで乗客を追跡して歩く速さに合わせる走行、巡回中に火災・負傷者・危険物を検知したときの緊急対応と管理者への通知に対応します。巡回とエスコートの走行、深度カメラを使った異常検知ビジョン、ロボットの状態が画面を主導し視覚障害者モードも備えた多言語の音声キオスク、現場の外からも見られる 3D ビュー付きの監視ダッシュボード、ROS と Web をつなぐブリッジで構成されています。
 
-`ROS 2` · `Nav2 / AMCL` · `rosbridge` · `WebSocket` · `React + TypeScript` · `C++` · `Python`
+↳ [元のチームリポジトリ](https://github.com/sungyu-sung/rokey_alfred)
+
+`ROS 2` · `Nav2 / AMCL` · `YOLO` · `ArUco` · `rosbridge` · `WebSocket` · `WebRTC` · `React + TypeScript` · `Flask` · `Supabase`
 
 #### 🎛️ [DR Pendant Studio — ロボットティーチングペンダント UI デモ](https://github.com/jinw00ch01/robot-teaching-pendant-ui)
 産業用ロボットコントローラーの運転フローを参考に作ったティーチングペンダント UI です。運転モードの切り替え、サーボと非常停止のインターロック、座標系ごとの JOG 操作、I/O モニタリング、プログラム実行の流れを一画面で扱い、安全条件に応じて操作が制限されるようにしました。
