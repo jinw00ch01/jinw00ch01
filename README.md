@@ -1,15 +1,10 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E34C26,10:DA5B0B,30:C6538C,75:3572A5,100:A371F7&height=100&section=header&text=&fontSize=0" width="100%" />
 
 <p align="center">
-  🌐 <b>한국어</b> · <a href="https://github.com/jinw00ch01/jinw00ch01/blob/main/README.en.md">English</a> · <a href="https://github.com/jinw00ch01/jinw00ch01/blob/main/README.zh.md">中文</a> · <a href="https://github.com/jinw00ch01/jinw00ch01/blob/main/README.ja.md">日本語</a>
-</p>
-
-<p align="center">
   <img src="https://github.com/jinw00ch01.png" width="160" alt="jinw00ch01" />
 </p>
 
 <h1 align="center">🤖 jinw00ch01 | Physical AI Engineer 🦾</h1>
-<h3 align="center"><i>"로봇에 지능을 입히는 Physical AI 공학자 · Robotics × AI"</i></h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&center=true&vCenter=true&width=700&lines=Physical+AI+Engineer;Robotics+%28ROS+2%29+%C3%97+AI;Embodied+AI+%C2%B7+Cobot+Control+%C2%B7+Reinforcement+Learning;AI+Modeling+%C2%B7+LLM+Services+%C2%B7+Full-Stack+Web;Doosan+ROKEY+Bootcamp" />
@@ -23,6 +18,16 @@
 
 ---
 
+<p align="center">
+  🌐 <b>한국어 · English · 中文 · 日本語</b><br />
+  <sub>언어를 눌러 펼치세요 · Click a language to expand · 点击语言展开 · 言語をクリックして展開</sub>
+</p>
+
+<details open>
+<summary><b>🌐 한국어</b></summary>
+
+<h3 align="center"><i>"로봇에 지능을 입히는 Physical AI 공학자 · Robotics × AI"</i></h3>
+
 ## 💖 About Me
 
 - 🤖 로봇과 AI를 결합하는 **Physical AI 공학자**를 지향합니다.
@@ -32,8 +37,6 @@
 - 🏆 영상·이미지·텍스트·정형 데이터를 다루는 **AI 경진대회**에 꾸준히 참가하며 모델링과 실험 운영을 익혔습니다.
 - 🌐 LLM 서비스와 웹을 **백엔드부터 배포까지** 직접 연결해 본 경험이 있습니다.
 - 🎓 **Education** — 한성대학교 컴퓨터공학과
-
----
 
 ## 📌 주요 프로젝트
 
@@ -155,6 +158,419 @@
 - [DeepL01](https://github.com/jinw00ch01/DeepL01) — 딥러닝 기초: PyTorch, CNN, LSTM, 전이학습
 - [DLCV](https://github.com/jinw00ch01/DLCV) — 컴퓨터 비전: 객체 검출과 인스턴스 분할 모델 계열
 
+</details>
+
+<details>
+<summary><b>🌐 English</b></summary>
+
+<h3 align="center"><i>"A Physical AI engineer who gives robots intelligence · Robotics × AI"</i></h3>
+
+## 💖 About Me
+
+- 🤖 I aim to be a **Physical AI engineer** who brings robotics and AI together.
+- 🦾 Interests: **Robotics (ROS 2)** · **Collaborative robot control** · **Embodied AI** · **LLM and vision applications**
+- 🔧 I build robot pipelines that run from **perception to decision to control**, along with the AI services that sit on top of them.
+- 🚀 At the **Doosan Robotics ROKEY Bootcamp** I worked with Doosan collaborative robots, ROS 2, and AI-driven automation.
+- 🏆 I regularly join **AI competitions** on video, image, text, and tabular data, where I practice modeling and running experiments.
+- 🌐 I have built LLM services and web apps end to end, **from backend to deployment**.
+- 🎓 **Education** — Computer Engineering, Hansung University
+
+## 📌 Featured Projects
+
+### 🦾 Physical AI · Robotics
+
+> Projects that tie perception, decision, and control into one flow, on real collaborative robots and in simulation.
+
+#### 🥞 [Fairy Pancake Workshop — pancake process automation with a collaborative robot](https://github.com/jinw00ch01/ROKEY7_FIRST_PROJECT)
+A single collaborative robot swaps tools on its own and runs the cooking process from placing the dough to adding toppings. Force and compliance control handle the soft dough, and a web kiosk and admin dashboard cover ordering, pausing, and recovery from protective stops.
+
+`ROS 2 Humble` · `Python` · `Doosan M0609` · `Firebase` · `Force / Compliance Control`
+
+#### 🥜 [Voice-ordered nut pick and place with a collaborative robot](https://github.com/jinw00ch01/ROKEY7_SECOND_PROJECT)
+You order by voice and the robot picks nuts by type and sends them out on a conveyor. Oriented bounding box detection gives the grasp direction, clustered nuts are pushed apart before picking, and dropped items are recounted and refilled. The voice web app, real-time database, perception, task management, robot control, and conveyor work together as one ROS 2 system.
+
+`ROS 2` · `YOLOv8-OBB` · `RealSense` · `Whisper` · `Supabase` · `React + Three.js`
+
+#### 🪐 [SuperDOGE — autonomous mission stack for Mars resource-collecting rovers](https://github.com/jinw00ch01/SuperDOGE)
+On procedurally generated Mars terrain, several rovers start without a map, find minerals, pick them up with a robot arm, and return to base. I took over a team project and improved it on my own, replacing demo shortcuts with sensor-based mapping, friction-only grasping, and a PPO policy I implemented myself, then re-measured against the original under the same conditions.
+
+↳ [Original team project](https://github.com/sungyu-sung/a-2_isaac)
+
+`ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
+
+#### 🤖 [ALFRED — autonomous escort robot for subway stations](https://github.com/sungyu-sung/rokey_alfred)
+A multi-robot escort system that guides passengers to their destination inside a subway station. It supports relay escorts handed over between floors, driving matched to walking pace, and alerts to staff when a hazard is detected. It is made up of patrol and escort driving, vision that detects hazards, a voice kiosk whose screens follow the robot state, a monitoring server, and a bridge between ROS and the web.
+
+`ROS 2` · `Nav2 / AMCL` · `rosbridge` · `WebSocket` · `React + TypeScript` · `C++` · `Python`
+
+#### 🎛️ [DR Pendant Studio — robot teach pendant UI demo](https://github.com/jinw00ch01/robot-teaching-pendant-ui)
+A teach pendant UI modeled on the operating flow of industrial robot controllers. One screen covers operation mode switching, servo and emergency-stop interlocks, jogging by coordinate frame, I/O monitoring, and program execution, and controls are restricted according to the safety state.
+
+`C#` · `WinForms` · `Safety Interlock` · `JOG` · `Digital I/O`
+
+#### 📐 [Robot Software Developer practical exam — Python examples explained](https://github.com/jinw00ch01/robot-sw-practical-python)
+A study guide that walks through the practical exam examples in the order of concept, equations, hand calculation, and code. It covers motion profiles, coordinate transforms, forward and inverse kinematics, the Jacobian, and quaternions, with figures and flowcharts I drew myself.
+
+`Python` · `Kinematics` · `Trajectory Planning` · `Jacobian` · `Quaternion`
+
+**Also** — [Voice kiosk UI for a TurtleBot guide robot](https://github.com/junsu122/Rokey_turtlebot) · [Image capture package for a TurtleBot4 mini project](https://github.com/sungyu-sung/a2_mini)
+
+### 🏆 AI Modeling · Competitions
+
+> Records of defining problems, designing validation, and running experiments under tight resources, across video, image, text, and tabular data.
+
+#### 🚘 [DACON AFDA Challenge — AI for analyzing staged accidents in dashcam video](https://github.com/jinw00ch01/Dacon_AFDA_Challenge)
+I built inference code that extracts whether a dashcam video was re-recorded, when the collision and cut-in happened, and how the ego vehicle was driving. It combines trained models with motion-based rules, and with few submissions available I raised the score by changing one thing at a time and rolling back regressions. I delegated the work to AI coding agents and made the calls on direction and submissions.
+
+`PyTorch` · `MViTv2` · `ResNet` · `Optical Flow` · `Offline Code Submission`
+
+#### 🎞️ [DACON Inha AI Challenge — generating future robot action video (world model)](https://github.com/jinw00ch01/Dacon_RobotWorldModel_ActionVideo)
+A world model task: given the first frame and the robot joint actions, generate the future video. Within the limits of a single laptop GPU, I fine-tuned a pretrained video generation model with action conditioning, and built a holdout set and my own scorer based on an inverse dynamics model so that submission candidates were judged against criteria fixed in advance.
+
+`PyTorch` · `diffusers` · `Cosmos-Predict` · `LoRA` · `Inverse Dynamics Model`
+
+#### 🔬 [Hardness prediction from synthetic microstructure images (hackathon)](https://github.com/jinw00ch01/microstructure-hardness-prediction)
+A regression task that predicts hardness from a single synthetic microstructure image. With little training data and heavily noisy images, I ran feature engineering, pretrained embeddings, CNNs, and ensembles in parallel, kept every model on the same validation protocol, and used trustworthy cross-validation as the basis for decisions. I also analyzed where the remaining error comes from and wrote it up as a report.
+
+`PyTorch` · `GBM` · `Pretrained Embeddings` · `CNN` · `Nested CV` · `Blending`
+
+#### 🚢 [DACON Vessel Identification Challenge](https://github.com/jinw00ch01/vessel_identification_challenge)
+A task that matches each port entry record to the same vessel in an official catalog. Names written as Korean transliterations, abbreviations, or with typos are searched by phonetic keys and edit distance to gather candidates, and a ranking model scores the compatibility of name, tonnage, vessel type, and flag. I also used submissions as a diagnostic tool to back out accuracy by record type.
+
+`LightGBM LambdaRank` · `String Matching` · `Unicode Normalization` · `Group CV`
+
+#### 📈 [News and social media driven investment insight system](https://github.com/jinw00ch01/Stock_Emotional_Analysis)
+A team project that reads how news and statements by influential figures move stock prices. We collected news and tweets, applied sentiment analysis, linked each item to the price movement that followed to build training data, and trained a time-series model. It also includes a web page that shows the sentiment of the latest news and advice for a company you enter.
+
+`FinBERT` · `VADER` · `LSTM` · `yfinance` · `Finnhub API` · `Pandas`
+
+#### 🕵️ [Generative AI text detection challenge](https://github.com/jinw00ch01/2025_SW_Centered_AI_Division)
+A Korean-language task that decides whether a paragraph was written by a person or by generative AI. Training labels exist only for whole documents while evaluation is per paragraph, so I addressed the gap with hierarchical document and paragraph modeling, plus Korean-specific features and an ensemble of transformers and boosting models.
+
+`Transformers` · `RoBERTa` · `XGBoost` · `LightGBM` · `Korean NLP`
+
+**Also** — [Hidden letter image classification and GPU training pipeline tuning](https://github.com/jinw00ch01/hidden_letters_prediction)
+
+### 🧠 AI Services · Full-Stack Web
+
+> Projects that put LLMs into a real service flow and connect backend, frontend, database, and deployment end to end.
+
+#### 🌏 [Wind Road — AI-powered personalized travel itinerary platform](https://github.com/jinw00ch01/TravelAIPlatform)
+A serverless platform where you enter your travel style, dates, party size, flights, and lodging, and AI builds an itinerary that accounts for real places and travel time. Flight and hotel search are integrated through external APIs, itineraries are drawn on a map, and plans are saved per account. A mobile app that shares the same backend was developed alongside it.
+
+[🎬 Demo video](https://youtu.be/RzQJm9uAX0c)
+
+`React` · `Tailwind CSS` · `AWS Lambda` · `API Gateway` · `DynamoDB` · `Cognito` · `Gemini API` · `Amadeus` · `Mapbox`
+
+#### 🚗 [BlackBox — RAG chatbot for road traffic regulations](https://github.com/jinw00ch01/BlackBox)
+A RAG chatbot that answers questions about road traffic regulations together with the retrieved sources. The API returns Knowledge Base search results alongside the LLM answer, and the API server was moved to a serverless function.
+
+`FastAPI` · `AWS Bedrock Knowledge Base` · `AWS Lambda` · `React` · `Tailwind CSS`
+
+#### 📰 [Rokey News — news summary and sentiment analysis web service](https://github.com/jinw00ch01/ROKEY_news)
+A service that collects news, adds LLM summaries and positive or negative sentiment, and lets you search and filter on the web. I connected the backend, frontend, database migrations, CI/CD, and cloud deployment on my own.
+
+`FastAPI` · `SQLAlchemy` · `PostgreSQL` · `React + TypeScript` · `Gemini API` · `GitHub Actions` · `Render`
+
+#### 🧸 [ReactionAI — AI that analyzes an emotion diary](https://github.com/jinw00ch01/Reaction)
+A web service where you write about the day's feelings and AI returns an analysis. It covers sign-up and token-based authentication, diary writing and history, and LLM response generation.
+
+`React` · `Node.js` · `Express` · `SQLite` · `OpenAI API` · `JWT`
+
+#### 🎓 [Py-SMS — student management system](https://github.com/jinw00ch01/ROKEY_python_pro_miniproject_01)
+A system that manages students, courses, enrollments, and grades, and provides a dashboard and analytics APIs. I implemented a custom user model with JWT authentication, the statistics APIs, the frontend, and the deployment setup.
+
+`Django REST Framework` · `Simple JWT` · `PostgreSQL` · `React + TypeScript` · `Render`
+
+#### 📚 [Library management system](https://github.com/jinw00ch01/Library)
+A library management system used by both patrons and staff. I designed a relational data model that spans books, loans and returns, overdue items, content, reviews, and suppliers, and built it through to the screens.
+
+`React` · `Ant Design` · `Node.js` · `Express` · `MySQL`
+
+**Also** — [Role-based product management with Spring Boot, Spring Security, and JPA](https://github.com/jinw00ch01/WebFrameWork2_Final_Subject)
+
+### 📓 Study Notes
+
+- [MLbasic](https://github.com/jinw00ch01/MLbasic) — Machine learning basics: classification metrics, ensembles, hyperparameter tuning
+- [DeepL01](https://github.com/jinw00ch01/DeepL01) — Deep learning basics: PyTorch, CNN, LSTM, transfer learning
+- [DLCV](https://github.com/jinw00ch01/DLCV) — Computer vision: object detection and instance segmentation model families
+
+</details>
+
+<details>
+<summary><b>🌐 中文</b></summary>
+
+<h3 align="center"><i>"为机器人赋予智能的 Physical AI 工程师 · Robotics × AI"</i></h3>
+
+## 💖 关于我
+
+- 🤖 目标是成为融合机器人与 AI 的 **Physical AI 工程师**。
+- 🦾 关注领域：**机器人学（ROS 2）** · **协作机器人控制** · **Embodied AI** · **LLM 与视觉应用**
+- 🔧 搭建从**感知（Perception）→ 决策 → 控制**的机器人流水线，以及运行在其之上的 AI 服务。
+- 🚀 在**斗山机器人 ROKEY 训练营**中实践了 Doosan 协作机器人、ROS 2 和基于 AI 的自动化。
+- 🏆 持续参加涉及视频、图像、文本和表格数据的 **AI 竞赛**，积累建模与实验管理经验。
+- 🌐 有独立完成 LLM 服务和 Web 应用**从后端到部署**全流程的经验。
+- 🎓 **Education** — 汉城大学 计算机工程系
+
+## 📌 主要项目
+
+### 🦾 Physical AI · 机器人
+
+> 在真实协作机器人和仿真环境中，将感知、决策与控制串成一条完整流程的项目。
+
+#### 🥞 [精灵松饼工坊 — 协作机器人松饼工序自动化](https://github.com/jinw00ch01/ROKEY7_FIRST_PROJECT)
+一台协作机器人自行更换多种工具，完成从放置面团到撒配料的烹饪工序。通过力控制和柔顺控制处理柔软的面团，并在网页自助终端和管理后台完成下单、暂停以及保护性停止后的恢复。
+
+`ROS 2 Humble` · `Python` · `Doosan M0609` · `Firebase` · `Force / Compliance Control`
+
+#### 🥜 [语音下单的坚果 Pick & Place 协作机器人系统](https://github.com/jinw00ch01/ROKEY7_SECOND_PROJECT)
+用语音下单后，协作机器人按种类抓取坚果并送上传送带。通过旋转框（OBB）检测计算抓取方向，对粘在一起的坚果先推开再抓取，并重新计数补足掉落的数量。语音对话网页、实时数据库、感知、任务管理、机器人控制和传送带作为一个 ROS 2 系统协同工作。
+
+`ROS 2` · `YOLOv8-OBB` · `RealSense` · `Whisper` · `Supabase` · `React + Three.js`
+
+#### 🪐 [SuperDOGE — 火星资源采集探测车自主任务栈](https://github.com/jinw00ch01/SuperDOGE)
+在程序化生成的火星地形上，多台探测车在没有地图的情况下出发，寻找矿物，用机械臂抓取装载并返回基地。我接手团队项目后独立改进，把演示用的临时方案替换为基于传感器的建图、仅靠摩擦力的抓取以及自己实现的 PPO 强化学习策略，并在与原版相同的条件下重新测量以确认改进效果。
+
+↳ [原团队项目](https://github.com/sungyu-sung/a-2_isaac)
+
+`ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
+
+#### 🤖 [ALFRED — 地铁站自主引导护送机器人](https://github.com/sungyu-sung/rokey_alfred)
+在地铁站内把乘客引导到目的地的多机器人护送系统。支持跨楼层交接的接力护送、配合步行速度的行驶，以及在检测到危险情况时通知管理员。系统由巡逻与护送行驶、检测异常情况的视觉模块、随机器人状态切换画面的语音自助终端、监控服务器，以及连接 ROS 与 Web 的桥接模块组成。
+
+`ROS 2` · `Nav2 / AMCL` · `rosbridge` · `WebSocket` · `React + TypeScript` · `C++` · `Python`
+
+#### 🎛️ [DR Pendant Studio — 机器人示教器 UI 演示](https://github.com/jinw00ch01/robot-teaching-pendant-ui)
+参考工业机器人控制器的操作流程制作的示教器界面。在一个画面中完成运行模式切换、伺服与急停互锁、按坐标系的 JOG 操作、I/O 监控和程序执行流程，并根据安全条件限制操作。
+
+`C#` · `WinForms` · `Safety Interlock` · `JOG` · `Digital I/O`
+
+#### 📐 [机器人软件开发技师实操考试 — Python 例题详解](https://github.com/jinw00ch01/robot-sw-practical-python)
+按照概念、公式、手算、代码讲解的顺序拆解实操例题的讲解集。用自己绘制的图和流程图整理了运动曲线、坐标变换、正逆运动学、雅可比矩阵和四元数。
+
+`Python` · `Kinematics` · `Trajectory Planning` · `Jacobian` · `Quaternion`
+
+**其他** — [TurtleBot 路线引导机器人的语音自助终端 UI](https://github.com/junsu122/Rokey_turtlebot) · [TurtleBot4 小型项目的图像采集功能包](https://github.com/sungyu-sung/a2_mini)
+
+### 🏆 AI 建模 · 竞赛
+
+> 涵盖视频、图像、文本和表格数据，记录了如何定义问题、设计验证并在有限资源下管理实验。
+
+#### 🚘 [DACON AFDA 挑战赛 — 行车记录仪视频蓄意事故分析 AI](https://github.com/jinw00ch01/Dacon_AFDA_Challenge)
+编写推理代码，从行车记录仪视频中判断是否为翻拍、碰撞与加塞的时间点以及本车的行驶状态。结合训练模型与基于运动的规则，在提交次数有限的条件下，以每次只改一处、变差就回退的方式提升分数。我把工作分配给 AI 编码代理，并负责方向和提交的判断。
+
+`PyTorch` · `MViTv2` · `ResNet` · `Optical Flow` · `Offline Code Submission`
+
+#### 🎞️ [DACON 仁荷 AI 挑战赛 — 机器人未来动作视频生成（世界模型）](https://github.com/jinw00ch01/Dacon_RobotWorldModel_ActionVideo)
+给定首帧和机器人关节动作来生成未来视频的世界模型任务。在只有一台笔记本 GPU 的限制下，对预训练视频生成模型进行动作条件微调，并构建了基于逆动力学模型的自评分器和留出集，事先定好判定标准再筛选提交候选。
+
+`PyTorch` · `diffusers` · `Cosmos-Predict` · `LoRA` · `Inverse Dynamics Model`
+
+#### 🔬 [合成微观组织图像硬度预测黑客松](https://github.com/jinw00ch01/microstructure-hardness-prediction)
+从单张合成微观组织图像预测硬度值的回归任务。在训练数据少、图像噪声大的条件下，并行尝试特征工程、预训练嵌入、CNN 和集成，让所有模型遵循同一套验证规范，并以可信的交叉验证作为判断依据。还分析了剩余误差的来源并整理成报告。
+
+`PyTorch` · `GBM` · `Pretrained Embeddings` · `CNN` · `Nested CV` · `Blending`
+
+#### 🚢 [DACON 船舶识别挑战赛](https://github.com/jinw00ch01/vessel_identification_challenge)
+为每条入港记录在官方船舶目录中找到同一艘船的匹配任务。针对以韩文音译、缩写或带错别字书写的船名，用发音键和编辑距离检索候选，再用排序模型对船名、吨位、船种和国籍的匹配程度打分。还把提交本身当作诊断工具，反推出各类记录的准确率。
+
+`LightGBM LambdaRank` · `String Matching` · `Unicode Normalization` · `Group CV`
+
+#### 📈 [基于新闻与社交媒体的间接投资洞察系统](https://github.com/jinw00ch01/Stock_Emotional_Analysis)
+解读新闻和有影响力人物的言论对股价影响的团队项目。采集新闻和推文并进行情感分析，将其与发布之后的股价变动关联起来构建训练数据，再训练时间序列模型。还制作了输入公司名称即可查看最新新闻情感与建议的网页。
+
+`FinBERT` · `VADER` · `LSTM` · `yfinance` · `Finnhub API` · `Pandas`
+
+#### 🕵️ [生成式 AI 文本判别挑战赛](https://github.com/jinw00ch01/2025_SW_Centered_AI_Division)
+判别一段文字出自人类还是生成式 AI 的韩语任务。训练标签只标在整篇文章上，而评测以段落为单位，我用文档与段落的层次建模来解决这一差异，并构建了韩语特有特征以及 Transformer 与提升树的集成。
+
+`Transformers` · `RoBERTa` · `XGBoost` · `LightGBM` · `Korean NLP`
+
+**其他** — [隐藏字母图像分类与 GPU 训练流水线优化](https://github.com/jinw00ch01/hidden_letters_prediction)
+
+### 🧠 AI 服务 · 全栈 Web
+
+> 把 LLM 接入真实的服务流程，并亲手打通后端、前端、数据库直至部署的项目。
+
+#### 🌏 [Wind Road — AI 定制旅行行程生成平台](https://github.com/jinw00ch01/TravelAIPlatform)
+输入旅行风格、时间、人数、航班和住宿后，由 AI 生成考虑真实地点与移动时间的行程的无服务器平台。通过外部 API 对接航班和酒店搜索，在地图上可视化行程，并按账号保存。同时还开发了使用同一后端的移动应用。
+
+[🎬 演示视频](https://youtu.be/RzQJm9uAX0c)
+
+`React` · `Tailwind CSS` · `AWS Lambda` · `API Gateway` · `DynamoDB` · `Cognito` · `Gemini API` · `Amadeus` · `Mapbox`
+
+#### 🚗 [BlackBox — 道路交通法规 RAG 聊天机器人](https://github.com/jinw00ch01/BlackBox)
+询问道路交通法规时，会连同检索到的依据一起作答的 RAG 聊天机器人。API 会同时返回 Knowledge Base 检索结果和 LLM 回答，API 服务器已迁移为无服务器函数。
+
+`FastAPI` · `AWS Bedrock Knowledge Base` · `AWS Lambda` · `React` · `Tailwind CSS`
+
+#### 📰 [Rokey News — 新闻摘要与情感分析 Web 服务](https://github.com/jinw00ch01/ROKEY_news)
+采集新闻后用 LLM 生成摘要和正负面分析，并可在网页上搜索和筛选的服务。后端、前端、数据库迁移、CI/CD 和云端部署均由我独立完成。
+
+`FastAPI` · `SQLAlchemy` · `PostgreSQL` · `React + TypeScript` · `Gemini API` · `GitHub Actions` · `Render`
+
+#### 🧸 [ReactionAI — 情绪日记分析 AI](https://github.com/jinw00ch01/Reaction)
+把当天的情绪写成日记后由 AI 进行分析并反馈的 Web 服务。实现了注册与基于令牌的认证、日记撰写与历史查看，以及 LLM 回复生成。
+
+`React` · `Node.js` · `Express` · `SQLite` · `OpenAI API` · `JWT`
+
+#### 🎓 [Py-SMS — 学生管理系统](https://github.com/jinw00ch01/ROKEY_python_pro_miniproject_01)
+管理学生、课程、选课和成绩，并提供仪表盘和分析 API 的系统。实现了自定义用户模型与 JWT 认证、统计 API、前端界面和部署配置。
+
+`Django REST Framework` · `Simple JWT` · `PostgreSQL` · `React + TypeScript` · `Render`
+
+#### 📚 [图书馆管理系统](https://github.com/jinw00ch01/Library)
+供读者和工作人员分别使用的图书馆管理系统。设计了涵盖图书登记与检索、借还、逾期、内容、评论和供应商等多个实体的关系型数据模型，并实现到界面。
+
+`React` · `Ant Design` · `Node.js` · `Express` · `MySQL`
+
+**其他** — [基于 Spring Boot、Spring Security 和 JPA 的按角色商品管理](https://github.com/jinw00ch01/WebFrameWork2_Final_Subject)
+
+### 📓 学习记录
+
+- [MLbasic](https://github.com/jinw00ch01/MLbasic) — 机器学习基础：分类评估、集成、超参数调优
+- [DeepL01](https://github.com/jinw00ch01/DeepL01) — 深度学习基础：PyTorch、CNN、LSTM、迁移学习
+- [DLCV](https://github.com/jinw00ch01/DLCV) — 计算机视觉：目标检测与实例分割模型系列
+
+</details>
+
+<details>
+<summary><b>🌐 日本語</b></summary>
+
+<h3 align="center"><i>"ロボットに知能を与える Physical AI エンジニア · Robotics × AI"</i></h3>
+
+## 💖 自己紹介
+
+- 🤖 ロボットと AI を結びつける **Physical AI エンジニア**を目指しています。
+- 🦾 関心分野：**ロボティクス（ROS 2）** · **協働ロボット制御** · **Embodied AI** · **LLM・ビジョン応用**
+- 🔧 **認識（Perception）→ 判断 → 制御**とつながるロボットパイプラインと、その上で動く AI サービスを作っています。
+- 🚀 **斗山ロボティクス ROKEY ブートキャンプ**で、Doosan 協働ロボット、ROS 2、AI による自動化に取り組みました。
+- 🏆 動画・画像・テキスト・表形式データを扱う **AI コンペ**に継続して参加し、モデリングと実験運用を身につけました。
+- 🌐 LLM サービスと Web アプリを**バックエンドからデプロイまで**一人でつないだ経験があります。
+- 🎓 **Education** — 漢城大学 コンピュータ工学科
+
+## 📌 主なプロジェクト
+
+### 🦾 Physical AI · ロボティクス
+
+> 実機の協働ロボットとシミュレーションで、認識・判断・制御を一つの流れにまとめたプロジェクトです。
+
+#### 🥞 [妖精のパンケーキ工房 — 協働ロボットによるパンケーキ工程の自動化](https://github.com/jinw00ch01/ROKEY7_FIRST_PROJECT)
+一台の協働ロボットが複数のツールを自分で持ち替えながら、生地の配置からトッピングまでの調理工程を行います。力制御とコンプライアンス制御で柔らかい生地を扱い、Web キオスクと管理者ダッシュボードから注文、一時停止、保護停止からの復帰まで操作できます。
+
+`ROS 2 Humble` · `Python` · `Doosan M0609` · `Firebase` · `Force / Compliance Control`
+
+#### 🥜 [音声注文によるナッツ Pick & Place 協働ロボットシステム](https://github.com/jinw00ch01/ROKEY7_SECOND_PROJECT)
+声で注文すると、協働ロボットがナッツを種類ごとにつまんでコンベヤへ送り出します。回転ボックス（OBB）検出で把持方向を計算し、くっついた粒は押して離し、落とした分は数え直して補充します。音声対話の Web、リアルタイムデータベース、認識、タスク管理、ロボット制御、コンベヤが一つの ROS 2 システムとして連動します。
+
+`ROS 2` · `YOLOv8-OBB` · `RealSense` · `Whisper` · `Supabase` · `React + Three.js`
+
+#### 🪐 [SuperDOGE — 火星資源採取ローバーの自律ミッションスタック](https://github.com/jinw00ch01/SuperDOGE)
+手続き生成された火星の地形で、複数のローバーが地図なしで出発し、鉱物を探してロボットアームでつかんで積み込み、基地へ戻ります。チームプロジェクトを引き継いで一人で改良し、デモ用の間に合わせをセンサーによる地図作成、摩擦だけで持ち上げる把持、自作の PPO 強化学習ポリシーに置き換え、元と同じ条件で測り直して改善を確認しました。
+
+↳ [元のチームプロジェクト](https://github.com/sungyu-sung/a-2_isaac)
+
+`ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
+
+#### 🤖 [ALFRED — 地下鉄駅の自律走行エスコートロボット](https://github.com/sungyu-sung/rokey_alfred)
+地下鉄駅で乗客を目的地まで案内するマルチロボットのエスコートシステムです。フロアをまたいで引き継ぐリレーエスコート、歩く速さに合わせた走行、危険を検知したときの管理者への通知に対応します。巡回とエスコートの走行、異常を検知するビジョン、ロボットの状態に応じて画面が切り替わる音声キオスク、監視サーバー、ROS と Web をつなぐブリッジで構成されています。
+
+`ROS 2` · `Nav2 / AMCL` · `rosbridge` · `WebSocket` · `React + TypeScript` · `C++` · `Python`
+
+#### 🎛️ [DR Pendant Studio — ロボットティーチングペンダント UI デモ](https://github.com/jinw00ch01/robot-teaching-pendant-ui)
+産業用ロボットコントローラーの運転フローを参考に作ったティーチングペンダント UI です。運転モードの切り替え、サーボと非常停止のインターロック、座標系ごとの JOG 操作、I/O モニタリング、プログラム実行の流れを一画面で扱い、安全条件に応じて操作が制限されるようにしました。
+
+`C#` · `WinForms` · `Safety Interlock` · `JOG` · `Digital I/O`
+
+#### 📐 [ロボットソフトウェア開発技士 実技 — Python 例題のやさしい解説](https://github.com/jinw00ch01/robot-sw-practical-python)
+実技の例題を、概念・式・手計算・コード解説の順にかみ砕いた解説集です。運動プロファイル、座標変換、順運動学と逆運動学、ヤコビアン、クォータニオンを、自作の図とフローチャートでまとめました。
+
+`Python` · `Kinematics` · `Trajectory Planning` · `Jacobian` · `Quaternion`
+
+**そのほか** — [TurtleBot 経路案内ロボットの音声キオスク UI](https://github.com/junsu122/Rokey_turtlebot) · [TurtleBot4 ミニプロジェクトの画像収集パッケージ](https://github.com/sungyu-sung/a2_mini)
+
+### 🏆 AI モデリング · コンペ
+
+> 動画・画像・テキスト・表形式データを問わず、問題を定義し、検証を設計し、限られたリソースで実験を運用した記録です。
+
+#### 🚘 [DACON AFDA チャレンジ — ドライブレコーダー映像の故意事故分析 AI](https://github.com/jinw00ch01/Dacon_AFDA_Challenge)
+ドライブレコーダー映像から、再撮影かどうか、衝突と割り込みの時点、自車の走行状態を取り出す推論コードを作りました。学習モデルと動きに基づくルールを組み合わせ、提出回数が少ない条件のなかで、一度に一つだけ変えて悪化したら戻す進め方でスコアを伸ばしました。AI コーディングエージェントに作業を分担させ、方針と提出を判断しました。
+
+`PyTorch` · `MViTv2` · `ResNet` · `Optical Flow` · `Offline Code Submission`
+
+#### 🎞️ [DACON 仁荷 AI チャレンジ — ロボットの未来行動動画生成（ワールドモデル）](https://github.com/jinw00ch01/Dacon_RobotWorldModel_ActionVideo)
+最初のフレームとロボットの関節行動から未来の動画を生成するワールドモデルの課題です。ノート PC の GPU 一台という制約のなかで、事前学習済みの動画生成モデルを行動条件付きでファインチューニングし、逆動力学モデルによる自前の採点器とホールドアウトを作って、あらかじめ決めた判定基準で提出候補を選びました。
+
+`PyTorch` · `diffusers` · `Cosmos-Predict` · `LoRA` · `Inverse Dynamics Model`
+
+#### 🔬 [合成微細組織画像の硬さ予測ハッカソン](https://github.com/jinw00ch01/microstructure-hardness-prediction)
+合成された微細組織画像一枚から硬さを予測する回帰課題です。学習データが少なくノイズの強い画像という条件で、特徴量設計、事前学習埋め込み、CNN、アンサンブルを並行して試し、すべてのモデルを同じ検証ルールに従わせて、信頼できる交差検証を判断基準にしました。残った誤差の原因まで分析してレポートにまとめています。
+
+`PyTorch` · `GBM` · `Pretrained Embeddings` · `CNN` · `Nested CV` · `Blending`
+
+#### 🚢 [DACON 船舶識別チャレンジ](https://github.com/jinw00ch01/vessel_identification_challenge)
+入港記録ごとに、公式の船舶カタログから同じ船を探して対応づける課題です。ハングルの音写、略語、誤字で書かれた船名を発音キーと編集距離で検索して候補を集め、ランキングモデルで船名・トン数・船種・国籍の整合性を採点しました。提出そのものを診断ツールとして使い、行の種類ごとの正解率を逆算しました。
+
+`LightGBM LambdaRank` · `String Matching` · `Unicode Normalization` · `Group CV`
+
+#### 📈 [ニュース・SNS に基づく間接投資インサイトシステム](https://github.com/jinw00ch01/Stock_Emotional_Analysis)
+ニュースや影響力のある人物の発言が株価に与える影響を読み取るチームプロジェクトです。ニュースとツイートを集めて感情分析を行い、発生後の株価変動と結びつけて学習データを作り、時系列モデルを学習しました。企業名を入力すると最新ニュースの感情と助言を表示する Web 画面も作りました。
+
+`FinBERT` · `VADER` · `LSTM` · `yfinance` · `Finnhub API` · `Pandas`
+
+#### 🕵️ [生成 AI テキスト判別チャレンジ](https://github.com/jinw00ch01/2025_SW_Centered_AI_Division)
+段落が人の書いた文章か生成 AI の書いた文章かを判別する韓国語の課題です。学習ラベルは文章全体に、評価は段落単位に付くという違いを、文書と段落の階層モデリングで解き、韓国語に特化した特徴量とトランスフォーマー・ブースティングのアンサンブルを組みました。
+
+`Transformers` · `RoBERTa` · `XGBoost` · `LightGBM` · `Korean NLP`
+
+**そのほか** — [隠れ文字の画像分類と GPU 学習パイプラインの最適化](https://github.com/jinw00ch01/hidden_letters_prediction)
+
+### 🧠 AI サービス · フルスタック Web
+
+> LLM を実際のサービスの流れに組み込み、バックエンド、フロントエンド、データベース、デプロイまで自分でつないだプロジェクトです。
+
+#### 🌏 [Wind Road — AI によるオーダーメイド旅行日程生成プラットフォーム](https://github.com/jinw00ch01/TravelAIPlatform)
+旅行のスタイル、期間、人数、航空便、宿を入力すると、AI が実在の場所と移動時間を考慮した日程を作るサーバーレスのプラットフォームです。航空便とホテルの検索を外部 API と連携し、地図上に日程を表示して、アカウントごとに保存します。同じバックエンドを使うモバイルアプリも合わせて開発しました。
+
+[🎬 デモ動画](https://youtu.be/RzQJm9uAX0c)
+
+`React` · `Tailwind CSS` · `AWS Lambda` · `API Gateway` · `DynamoDB` · `Cognito` · `Gemini API` · `Amadeus` · `Mapbox`
+
+#### 🚗 [BlackBox — 道路交通規定の RAG チャットボット](https://github.com/jinw00ch01/BlackBox)
+道路交通の規定について尋ねると、検索した根拠と一緒に答える RAG チャットボットです。Knowledge Base の検索結果と LLM の回答をまとめて返す API を作り、API サーバーをサーバーレス関数へ移しました。
+
+`FastAPI` · `AWS Bedrock Knowledge Base` · `AWS Lambda` · `React` · `Tailwind CSS`
+
+#### 📰 [Rokey News — ニュース要約・感情分析 Web サービス](https://github.com/jinw00ch01/ROKEY_news)
+ニュースを集めて LLM で要約とポジティブ・ネガティブ分析を付け、Web 上で検索と絞り込みができるサービスです。バックエンド、フロントエンド、DB マイグレーション、CI/CD、クラウドへのデプロイまで一人でつなぎました。
+
+`FastAPI` · `SQLAlchemy` · `PostgreSQL` · `React + TypeScript` · `Gemini API` · `GitHub Actions` · `Render`
+
+#### 🧸 [ReactionAI — 感情日記を分析する AI](https://github.com/jinw00ch01/Reaction)
+その日の気持ちを日記に書くと AI が分析して返してくれる Web サービスです。会員登録とトークンによる認証、日記の作成と履歴の閲覧、LLM の応答生成を実装しました。
+
+`React` · `Node.js` · `Express` · `SQLite` · `OpenAI API` · `JWT`
+
+#### 🎓 [Py-SMS — 学生管理システム](https://github.com/jinw00ch01/ROKEY_python_pro_miniproject_01)
+学生、科目、履修、成績を管理し、ダッシュボードと分析 API を提供するシステムです。カスタムユーザーモデルと JWT 認証、統計 API、フロントエンド画面、デプロイ構成を実装しました。
+
+`Django REST Framework` · `Simple JWT` · `PostgreSQL` · `React + TypeScript` · `Render`
+
+#### 📚 [図書館管理システム](https://github.com/jinw00ch01/Library)
+利用者と職員がそれぞれ使う図書館管理システムです。図書の登録と検索、貸出と返却、延滞、コンテンツ、レビュー、取引先まで、多くのエンティティが絡むリレーショナルデータモデルを設計し、画面まで実装しました。
+
+`React` · `Ant Design` · `Node.js` · `Express` · `MySQL`
+
+**そのほか** — [Spring Boot・Spring Security・JPA によるロール別商品管理](https://github.com/jinw00ch01/WebFrameWork2_Final_Subject)
+
+### 📓 学習記録
+
+- [MLbasic](https://github.com/jinw00ch01/MLbasic) — 機械学習の基礎：分類評価、アンサンブル、ハイパーパラメータ調整
+- [DeepL01](https://github.com/jinw00ch01/DeepL01) — 深層学習の基礎：PyTorch、CNN、LSTM、転移学習
+- [DLCV](https://github.com/jinw00ch01/DLCV) — コンピュータビジョン：物体検出とインスタンスセグメンテーションのモデル群
+
+</details>
+
 ---
 
 ## 🛠️ Tech Stack
@@ -232,14 +648,14 @@
 
 ## 🔗 Links
 - 🐙 [GitHub](https://github.com/jinw00ch01)
-- 🎬 [Wind Road 시연영상](https://youtu.be/RzQJm9uAX0c)
+- 🎬 [Wind Road demo video](https://youtu.be/RzQJm9uAX0c)
 <!-- 포트폴리오 사이트, LinkedIn 링크는 준비되면 scripts/build_readme.py에서 추가 -->
 
 ---
 
 ## 📬 Contact
 📧 **Email**: herofactorycjw1998@gmail.com  
-함께 배우고 만들어갈 협업이라면 언제든 환영합니다. Feel free to connect! 🙌
+I am always open to collaboration where we can learn and build together. Feel free to connect! 🙌
 
 ---
 
