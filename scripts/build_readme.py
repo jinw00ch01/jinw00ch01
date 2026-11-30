@@ -3,7 +3,7 @@
 """프로필 README를 4개 언어(ko, en, zh, ja)로 생성한다.
 
 내용을 고칠 때는 이 파일의 문구를 고친 뒤 `python3 scripts/build_readme.py`를 실행한다.
-README.md 한 파일 안에 언어별 접이식 블록(<details>)이 만들어진다. 한국어만 펼쳐진 상태로 시작한다.
+README.md 한 파일 안에 언어별 접이식 블록(<details>)이 만들어진다. 순서는 English, 한국어, 中文, 日本語이고 English만 펼쳐진 상태로 시작한다.
 소개와 프로젝트 설명은 언어별 블록에, Tech Stack 등 언어와 무관한 부분은 아래에 한 번만 둔다.
 규칙: 프로젝트 설명에는 구체적인 수치를 넣지 않는다.
 """
@@ -12,8 +12,8 @@ from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 USER = "jinw00ch01"
-LANGS = ["ko", "en", "zh", "ja"]
-DEFAULT_LANG = "ko"  # 처음부터 펼쳐 둘 언어
+LANGS = ["en", "ko", "zh", "ja"]  # 블록 순서
+DEFAULT_LANG = "en"  # 처음부터 펼쳐 둘 언어
 SHARED = "en"  # 언어 블록 밖 공통 영역에 쓰는 언어
 LANG_NAMES = {"ko": "한국어", "en": "English", "zh": "中文", "ja": "日本語"}
 GRADIENT = "0:E34C26,10:DA5B0B,30:C6538C,75:3572A5,100:A371F7"
@@ -322,7 +322,7 @@ STACK = [
 
 
 def lang_hint():
-    hint = "언어를 눌러 펼치세요 · Click a language to expand · 点击语言展开 · 言語をクリックして展開"
+    hint = "Click a language to expand · 언어를 눌러 펼치세요 · 点击语言展开 · 言語をクリックして展開"
     return f'<p align="center">\n  🌐 <b>{" · ".join(LANG_NAMES[l] for l in LANGS)}</b><br />\n  <sub>{hint}</sub>\n</p>'
 
 
