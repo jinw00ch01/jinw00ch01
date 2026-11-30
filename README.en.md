@@ -42,24 +42,24 @@
 > Projects that tie perception, decision, and control into one flow, on real collaborative robots and in simulation.
 
 #### 🥞 [Fairy Pancake Workshop — pancake process automation with a collaborative robot](https://github.com/jinw00ch01/ROKEY7_FIRST_PROJECT)
-A single collaborative robot swaps tools on its own and runs the cooking process from placing the dough to adding toppings. Force and compliance control handle the soft dough, and a web kiosk and admin dashboard cover ordering, pausing, and recovery from protective stops. I worked on process integration, the Firebase backend, and the stop-and-recover flow.
+A single collaborative robot swaps tools on its own and runs the cooking process from placing the dough to adding toppings. Force and compliance control handle the soft dough, and a web kiosk and admin dashboard cover ordering, pausing, and recovery from protective stops.
 
 `ROS 2 Humble` · `Python` · `Doosan M0609` · `Firebase` · `Force / Compliance Control`
 
 #### 🥜 [Voice-ordered nut pick and place with a collaborative robot](https://github.com/jinw00ch01/ROKEY7_SECOND_PROJECT)
-You order by voice and the robot picks nuts by type and sends them out on a conveyor. Oriented bounding box detection gives the grasp direction, clustered nuts are pushed apart before picking, and dropped items are recounted and refilled. I trained the detection model and integrated the perception, task management, and robot control pipeline.
+You order by voice and the robot picks nuts by type and sends them out on a conveyor. Oriented bounding box detection gives the grasp direction, clustered nuts are pushed apart before picking, and dropped items are recounted and refilled. The voice web app, real-time database, perception, task management, robot control, and conveyor work together as one ROS 2 system.
 
 `ROS 2` · `YOLOv8-OBB` · `RealSense` · `Whisper` · `Supabase` · `React + Three.js`
 
 #### 🪐 [SuperDOGE — autonomous mission stack for Mars resource-collecting rovers](https://github.com/jinw00ch01/SuperDOGE)
 On procedurally generated Mars terrain, several rovers start without a map, find minerals, pick them up with a robot arm, and return to base. I took over a team project and improved it on my own, replacing demo shortcuts with sensor-based mapping, friction-only grasping, and a PPO policy I implemented myself, then re-measured against the original under the same conditions.
 
-↳ [Original team project (I owned the perception and manipulation track)](https://github.com/sungyu-sung/a-2_isaac)
+↳ [Original team project](https://github.com/sungyu-sung/a-2_isaac)
 
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
 
 #### 🤖 [ALFRED — autonomous escort robot for subway stations](https://github.com/sungyu-sung/rokey_alfred)
-A multi-robot escort system that guides passengers to their destination inside a subway station. It supports relay escorts handed over between floors, driving matched to walking pace, and alerts to staff when a hazard is detected. I built the kiosk whose screens follow the robot state, the voice input, the monitoring server, and the bridge between ROS and the web.
+A multi-robot escort system that guides passengers to their destination inside a subway station. It supports relay escorts handed over between floors, driving matched to walking pace, and alerts to staff when a hazard is detected. It is made up of patrol and escort driving, vision that detects hazards, a voice kiosk whose screens follow the robot state, a monitoring server, and a bridge between ROS and the web.
 
 `ROS 2` · `Nav2 / AMCL` · `rosbridge` · `WebSocket` · `React + TypeScript` · `C++` · `Python`
 
@@ -100,7 +100,7 @@ A task that matches each port entry record to the same vessel in an official cat
 `LightGBM LambdaRank` · `String Matching` · `Unicode Normalization` · `Group CV`
 
 #### 📈 [News and social media driven investment insight system](https://github.com/jinw00ch01/Stock_Emotional_Analysis)
-A team project that reads how news and statements by influential figures move stock prices. We collected news and tweets, applied sentiment analysis, linked each item to the price movement that followed to build training data, and trained a time-series model. I handled data collection, sentiment analysis, and modeling.
+A team project that reads how news and statements by influential figures move stock prices. We collected news and tweets, applied sentiment analysis, linked each item to the price movement that followed to build training data, and trained a time-series model. It also includes a web page that shows the sentiment of the latest news and advice for a company you enter.
 
 `FinBERT` · `VADER` · `LSTM` · `yfinance` · `Finnhub API` · `Pandas`
 
@@ -116,14 +116,14 @@ A Korean-language task that decides whether a paragraph was written by a person 
 > Projects that put LLMs into a real service flow and connect backend, frontend, database, and deployment end to end.
 
 #### 🌏 [Wind Road — AI-powered personalized travel itinerary platform](https://github.com/jinw00ch01/TravelAIPlatform)
-A serverless platform where you enter your travel style, dates, party size, flights, and lodging, and AI builds an itinerary that accounts for real places and travel time. Flight and hotel search are integrated through external APIs, itineraries are drawn on a map, and plans are saved per account. I built the home screen, the travel planner, and the flight and lodging functions.
+A serverless platform where you enter your travel style, dates, party size, flights, and lodging, and AI builds an itinerary that accounts for real places and travel time. Flight and hotel search are integrated through external APIs, itineraries are drawn on a map, and plans are saved per account. A mobile app that shares the same backend was developed alongside it.
 
 [🎬 Demo video](https://youtu.be/RzQJm9uAX0c)
 
 `React` · `Tailwind CSS` · `AWS Lambda` · `API Gateway` · `DynamoDB` · `Cognito` · `Gemini API` · `Amadeus` · `Mapbox`
 
 #### 🚗 [BlackBox — RAG chatbot for road traffic regulations](https://github.com/jinw00ch01/BlackBox)
-A RAG chatbot that answers questions about road traffic regulations together with the retrieved sources. I built the API that returns Knowledge Base search results alongside the LLM answer, and moved the API server to a serverless function.
+A RAG chatbot that answers questions about road traffic regulations together with the retrieved sources. The API returns Knowledge Base search results alongside the LLM answer, and the API server was moved to a serverless function.
 
 `FastAPI` · `AWS Bedrock Knowledge Base` · `AWS Lambda` · `React` · `Tailwind CSS`
 
@@ -133,7 +133,7 @@ A service that collects news, adds LLM summaries and positive or negative sentim
 `FastAPI` · `SQLAlchemy` · `PostgreSQL` · `React + TypeScript` · `Gemini API` · `GitHub Actions` · `Render`
 
 #### 🧸 [ReactionAI — AI that analyzes an emotion diary](https://github.com/jinw00ch01/Reaction)
-A web service where you write about the day's feelings and AI returns an analysis. I implemented sign-up and token-based authentication, diary writing and history, and LLM response generation.
+A web service where you write about the day's feelings and AI returns an analysis. It covers sign-up and token-based authentication, diary writing and history, and LLM response generation.
 
 `React` · `Node.js` · `Express` · `SQLite` · `OpenAI API` · `JWT`
 

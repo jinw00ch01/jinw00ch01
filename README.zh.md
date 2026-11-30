@@ -42,24 +42,24 @@
 > 在真实协作机器人和仿真环境中，将感知、决策与控制串成一条完整流程的项目。
 
 #### 🥞 [精灵松饼工坊 — 协作机器人松饼工序自动化](https://github.com/jinw00ch01/ROKEY7_FIRST_PROJECT)
-一台协作机器人自行更换多种工具，完成从放置面团到撒配料的烹饪工序。通过力控制和柔顺控制处理柔软的面团，并在网页自助终端和管理后台完成下单、暂停以及保护性停止后的恢复。我负责工序整合、Firebase 后端和停止后的恢复流程。
+一台协作机器人自行更换多种工具，完成从放置面团到撒配料的烹饪工序。通过力控制和柔顺控制处理柔软的面团，并在网页自助终端和管理后台完成下单、暂停以及保护性停止后的恢复。
 
 `ROS 2 Humble` · `Python` · `Doosan M0609` · `Firebase` · `Force / Compliance Control`
 
 #### 🥜 [语音下单的坚果 Pick & Place 协作机器人系统](https://github.com/jinw00ch01/ROKEY7_SECOND_PROJECT)
-用语音下单后，协作机器人按种类抓取坚果并送上传送带。通过旋转框（OBB）检测计算抓取方向，对粘在一起的坚果先推开再抓取，并重新计数补足掉落的数量。我负责检测模型训练，以及感知、任务管理和机器人控制流水线的整合。
+用语音下单后，协作机器人按种类抓取坚果并送上传送带。通过旋转框（OBB）检测计算抓取方向，对粘在一起的坚果先推开再抓取，并重新计数补足掉落的数量。语音对话网页、实时数据库、感知、任务管理、机器人控制和传送带作为一个 ROS 2 系统协同工作。
 
 `ROS 2` · `YOLOv8-OBB` · `RealSense` · `Whisper` · `Supabase` · `React + Three.js`
 
 #### 🪐 [SuperDOGE — 火星资源采集探测车自主任务栈](https://github.com/jinw00ch01/SuperDOGE)
 在程序化生成的火星地形上，多台探测车在没有地图的情况下出发，寻找矿物，用机械臂抓取装载并返回基地。我接手团队项目后独立改进，把演示用的临时方案替换为基于传感器的建图、仅靠摩擦力的抓取以及自己实现的 PPO 强化学习策略，并在与原版相同的条件下重新测量以确认改进效果。
 
-↳ [原团队项目（负责感知与机械臂操作部分）](https://github.com/sungyu-sung/a-2_isaac)
+↳ [原团队项目](https://github.com/sungyu-sung/a-2_isaac)
 
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
 
 #### 🤖 [ALFRED — 地铁站自主引导护送机器人](https://github.com/sungyu-sung/rokey_alfred)
-在地铁站内把乘客引导到目的地的多机器人护送系统。支持跨楼层交接的接力护送、配合步行速度的行驶，以及在检测到危险情况时通知管理员。我负责随机器人状态切换画面的自助终端、语音输入、监控服务器，以及连接 ROS 与 Web 的桥接模块。
+在地铁站内把乘客引导到目的地的多机器人护送系统。支持跨楼层交接的接力护送、配合步行速度的行驶，以及在检测到危险情况时通知管理员。系统由巡逻与护送行驶、检测异常情况的视觉模块、随机器人状态切换画面的语音自助终端、监控服务器，以及连接 ROS 与 Web 的桥接模块组成。
 
 `ROS 2` · `Nav2 / AMCL` · `rosbridge` · `WebSocket` · `React + TypeScript` · `C++` · `Python`
 
@@ -100,7 +100,7 @@
 `LightGBM LambdaRank` · `String Matching` · `Unicode Normalization` · `Group CV`
 
 #### 📈 [基于新闻与社交媒体的间接投资洞察系统](https://github.com/jinw00ch01/Stock_Emotional_Analysis)
-解读新闻和有影响力人物的言论对股价影响的团队项目。采集新闻和推文并进行情感分析，将其与发布之后的股价变动关联起来构建训练数据，再训练时间序列模型。我负责数据采集、情感分析和建模。
+解读新闻和有影响力人物的言论对股价影响的团队项目。采集新闻和推文并进行情感分析，将其与发布之后的股价变动关联起来构建训练数据，再训练时间序列模型。还制作了输入公司名称即可查看最新新闻情感与建议的网页。
 
 `FinBERT` · `VADER` · `LSTM` · `yfinance` · `Finnhub API` · `Pandas`
 
@@ -116,14 +116,14 @@
 > 把 LLM 接入真实的服务流程，并亲手打通后端、前端、数据库直至部署的项目。
 
 #### 🌏 [Wind Road — AI 定制旅行行程生成平台](https://github.com/jinw00ch01/TravelAIPlatform)
-输入旅行风格、时间、人数、航班和住宿后，由 AI 生成考虑真实地点与移动时间的行程的无服务器平台。通过外部 API 对接航班和酒店搜索，在地图上可视化行程，并按账号保存。我负责首页、旅行规划器以及航班和住宿对接函数。
+输入旅行风格、时间、人数、航班和住宿后，由 AI 生成考虑真实地点与移动时间的行程的无服务器平台。通过外部 API 对接航班和酒店搜索，在地图上可视化行程，并按账号保存。同时还开发了使用同一后端的移动应用。
 
 [🎬 演示视频](https://youtu.be/RzQJm9uAX0c)
 
 `React` · `Tailwind CSS` · `AWS Lambda` · `API Gateway` · `DynamoDB` · `Cognito` · `Gemini API` · `Amadeus` · `Mapbox`
 
 #### 🚗 [BlackBox — 道路交通法规 RAG 聊天机器人](https://github.com/jinw00ch01/BlackBox)
-询问道路交通法规时，会连同检索到的依据一起作答的 RAG 聊天机器人。我实现了同时返回 Knowledge Base 检索结果和 LLM 回答的 API，并把 API 服务器迁移为无服务器函数。
+询问道路交通法规时，会连同检索到的依据一起作答的 RAG 聊天机器人。API 会同时返回 Knowledge Base 检索结果和 LLM 回答，API 服务器已迁移为无服务器函数。
 
 `FastAPI` · `AWS Bedrock Knowledge Base` · `AWS Lambda` · `React` · `Tailwind CSS`
 
