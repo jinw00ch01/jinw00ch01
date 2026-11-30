@@ -3,7 +3,8 @@
 """프로필 README를 4개 언어(ko, en, zh, ja)로 생성한다.
 
 내용을 고칠 때는 이 파일의 문구를 고친 뒤 `python3 scripts/build_readme.py`를 실행한다.
-README.md(한국어), README.en.md, README.zh.md, README.ja.md가 다시 만들어진다.
+README.md 한 파일 안에 언어별 접이식 블록(<details>)이 만들어진다. 한국어만 펼쳐진 상태로 시작한다.
+소개와 프로젝트 설명은 언어별 블록에, Tech Stack 등 언어와 무관한 부분은 아래에 한 번만 둔다.
 규칙: 프로젝트 설명에는 구체적인 수치를 넣지 않는다.
 """
 import os
@@ -11,9 +12,9 @@ from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 USER = "jinw00ch01"
-BASE = f"https://github.com/{USER}/{USER}/blob/main/"
 LANGS = ["ko", "en", "zh", "ja"]
-FILES = {"ko": "README.md", "en": "README.en.md", "zh": "README.zh.md", "ja": "README.ja.md"}
+DEFAULT_LANG = "ko"  # 처음부터 펼쳐 둘 언어
+SHARED = "en"  # 언어 블록 밖 공통 영역에 쓰는 언어
 LANG_NAMES = {"ko": "한국어", "en": "English", "zh": "中文", "ja": "日本語"}
 GRADIENT = "0:E34C26,10:DA5B0B,30:C6538C,75:3572A5,100:A371F7"
 
@@ -320,14 +321,9 @@ STACK = [
 ]
 
 
-def lang_switcher(cur):
-    parts = []
-    for l in LANGS:
-        if l == cur:
-            parts.append(f"<b>{LANG_NAMES[l]}</b>")
-        else:
-            parts.append(f'<a href="{BASE}{FILES[l]}">{LANG_NAMES[l]}</a>')
-    return '<p align="center">\n  🌐 ' + " · ".join(parts) + "\n</p>"
+def lang_hint():
+    hint = "언어를 눌러 펼치세요 · Click a language to expand · 点击语言展开 · 言語をクリックして展開"
+    return f'<p align="center">\n  🌐 <b>{" · ".join(LANG_NAMES[l] for l in LANGS)}</b><br />\n  <sub>{hint}</sub>\n</p>'
 
 
 def badge(label, color, logo):
@@ -338,23 +334,14 @@ def badge(label, color, logo):
     return f'  <img src="https://img.shields.io/badge/{label}-{color}?style=for-the-badge{logo_part}" />'
 
 
-def build(lang):
-    o = []
-    o.append(f'<img src="https://capsule-render.vercel.app/api?type=waving&color={GRADIENT}&height=100&section=header&text=&fontSize=0" width="100%" />')
-    o.append("")
-    o.append(lang_switcher(lang))
-    o.append("")
-    o.append(f'<p align="center">\n  <img src="https://github.com/{USER}.png" width="160" alt="{USER}" />\n</p>')
-    o.append("")
-    o.append(f'<h1 align="center">🤖 {USER} | Physical AI Engineer 🦾</h1>')
-    o.append(f'<h3 align="center"><i>"{T["tagline"][lang]}"</i></h3>')
-    o.append("")
-    o.append('<p align="center">\n  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&center=true&vCenter=true&width=700&lines=Physical+AI+Engineer;Robotics+%28ROS+2%29+%C3%97+AI;Embodied+AI+%C2%B7+Cobot+Control+%C2%B7+Reinforcement+Learning;AI+Modeling+%C2%B7+LLM+Services+%C2%B7+Full-Stack+Web;Doosan+ROKEY+Bootcamp" />\n</p>')
-    o.append("")
-    o.append(f'<p align="center">\n  <img src="https://komarev.com/ghpvc/?username={USER}&label=Profile%20views&color=0e75b6&style=flat" />\n  <img src="https://img.shields.io/github/followers/{USER}?label=Followers&style=social" />\n  <img src="https://img.shields.io/github/stars/{USER}?label=Stars&style=social" />\n</p>')
-    o += ["", "---", "", f"## {T['about_h'][lang]}", ""]
+def lang_block(lang):
+    """한 언어의 소개와 프로젝트 설명을 접이식 블록으로 만든다."""
+    o = ["<details open>" if lang == DEFAULT_LANG else "<details>",
+         f"<summary><b>🌐 {LANG_NAMES[lang]}</b></summary>", "",
+         f'<h3 align="center"><i>"{T["tagline"][lang]}"</i></h3>', "",
+         f"## {T['about_h'][lang]}", ""]
     o += [f"- {line}" for line in T["about"][lang]]
-    o += ["", "---", "", f"## {T['projects_h'][lang]}", ""]
+    o += ["", f"## {T['projects_h'][lang]}", ""]
     for sec in SECTORS:
         o += [f"### {sec['title'][lang]}", "", f"> {sec['lead'][lang]}", ""]
         for c in sec["cards"]:
@@ -378,9 +365,27 @@ def build(lang):
     o += [f"### {STUDY['title'][lang]}", ""]
     for repo, label in STUDY["items"]:
         o.append(f"- [{repo.split('/')[1]}](https://github.com/{repo}) — {label[lang]}")
-    o += ["", "---", "", f"## {T['stack_h'][lang]}", ""]
+    o += ["", "</details>", ""]
+    return o
+
+
+def build():
+    o = []
+    o.append(f'<img src="https://capsule-render.vercel.app/api?type=waving&color={GRADIENT}&height=100&section=header&text=&fontSize=0" width="100%" />')
+    o.append("")
+    o.append(f'<p align="center">\n  <img src="https://github.com/{USER}.png" width="160" alt="{USER}" />\n</p>')
+    o.append("")
+    o.append(f'<h1 align="center">🤖 {USER} | Physical AI Engineer 🦾</h1>')
+    o.append("")
+    o.append('<p align="center">\n  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&center=true&vCenter=true&width=700&lines=Physical+AI+Engineer;Robotics+%28ROS+2%29+%C3%97+AI;Embodied+AI+%C2%B7+Cobot+Control+%C2%B7+Reinforcement+Learning;AI+Modeling+%C2%B7+LLM+Services+%C2%B7+Full-Stack+Web;Doosan+ROKEY+Bootcamp" />\n</p>')
+    o.append("")
+    o.append(f'<p align="center">\n  <img src="https://komarev.com/ghpvc/?username={USER}&label=Profile%20views&color=0e75b6&style=flat" />\n  <img src="https://img.shields.io/github/followers/{USER}?label=Followers&style=social" />\n  <img src="https://img.shields.io/github/stars/{USER}?label=Stars&style=social" />\n</p>')
+    o += ["", "---", "", lang_hint(), ""]
+    for lang in LANGS:
+        o += lang_block(lang)
+    o += ["---", "", f"## {T['stack_h'][SHARED]}", ""]
     for title, kind, data in STACK:
-        o.append(f"### {title[lang]}")
+        o.append(f"### {title[SHARED]}")
         o.append('<p align="center">')
         if kind == "badges":
             o += [badge(*b) for b in data]
@@ -394,17 +399,16 @@ def build(lang):
           f'    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/{USER}/{USER}/output/github-contribution-grid-snake.svg" />',
           f'    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/{USER}/{USER}/output/github-contribution-grid-snake.svg" />',
           "  </picture>", "</div>", "", "---", "",
-          f"## {T['links_h'][lang]}", f"- 🐙 [GitHub](https://github.com/{USER})",
-          f"- 🎬 [{T['demo_link'][lang]}](https://youtu.be/RzQJm9uAX0c)",
+          f"## {T['links_h'][SHARED]}", f"- 🐙 [GitHub](https://github.com/{USER})",
+          f"- 🎬 [{T['demo_link'][SHARED]}](https://youtu.be/RzQJm9uAX0c)",
           "<!-- 포트폴리오 사이트, LinkedIn 링크는 준비되면 scripts/build_readme.py에서 추가 -->",
-          "", "---", "", f"## {T['contact_h'][lang]}",
-          "📧 **Email**: herofactorycjw1998@gmail.com  ", T["contact"][lang], "", "---", "",
+          "", "---", "", f"## {T['contact_h'][SHARED]}",
+          "📧 **Email**: herofactorycjw1998@gmail.com  ", T["contact"][SHARED], "", "---", "",
           f'<p align="center">\n  <img src="https://capsule-render.vercel.app/api?type=rect&color={GRADIENT}&height=40&section=footer&text=&fontSize=0" width="100%"/>\n</p>', ""]
     return "\n".join(o)
 
 
 if __name__ == "__main__":
-    for lang in LANGS:
-        with open(os.path.join(ROOT, FILES[lang]), "w", encoding="utf-8") as f:
-            f.write(build(lang))
-        print("wrote", FILES[lang])
+    with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as f:
+        f.write(build())
+    print("wrote README.md")
