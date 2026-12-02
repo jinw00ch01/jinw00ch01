@@ -16,6 +16,10 @@
   <img src="https://img.shields.io/github/stars/jinw00ch01?label=Stars&style=social" />
 </p>
 
+<p align="center">
+  <a href="https://jin-w00-ch01-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20website-6439F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" /></a>
+</p>
+
 ---
 
 <p align="center">
@@ -655,9 +659,10 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 ---
 
 ## 🔗 Links
+- 🗂️ [Portfolio website](https://jin-w00-ch01-portfolio.vercel.app)
 - 🐙 [GitHub](https://github.com/jinw00ch01)
 - 🎬 [Wind Road demo video](https://youtu.be/RzQJm9uAX0c)
-<!-- 포트폴리오 사이트, LinkedIn 링크는 준비되면 scripts/build_readme.py에서 추가 -->
+<!-- LinkedIn 링크는 준비되면 scripts/build_readme.py에서 추가 -->
 
 ---
 

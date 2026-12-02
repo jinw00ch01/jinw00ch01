@@ -18,6 +18,8 @@ DEFAULT_LANG = "en"  # 처음부터 펼쳐 둘 언어
 SHARED = "en"  # 언어 블록 밖 공통 영역에 쓰는 언어
 LANG_NAMES = {"ko": "한국어", "en": "English", "zh": "中文", "ja": "日本語"}
 GRADIENT = "0:E34C26,10:DA5B0B,30:C6538C,75:3572A5,100:A371F7"
+# 포트폴리오 사이트 주소. 커스텀 도메인을 붙이면 이 값만 바꾸고 다시 생성한다.
+PORTFOLIO_URL = "https://jin-w00-ch01-portfolio.vercel.app"
 
 T = {
     "tagline": {
@@ -71,6 +73,7 @@ T = {
     "demo": {"ko": "🎬 시연영상", "en": "🎬 Demo video", "zh": "🎬 演示视频", "ja": "🎬 デモ動画"},
     "stack_h": {"ko": "🛠️ Tech Stack", "en": "🛠️ Tech Stack", "zh": "🛠️ 技术栈", "ja": "🛠️ 技術スタック"},
     "links_h": {"ko": "🔗 Links", "en": "🔗 Links", "zh": "🔗 链接", "ja": "🔗 リンク"},
+    "portfolio_link": {"ko": "포트폴리오 사이트", "en": "Portfolio website", "zh": "作品集网站", "ja": "ポートフォリオサイト"},
     "demo_link": {"ko": "Wind Road 시연영상", "en": "Wind Road demo video", "zh": "Wind Road 演示视频", "ja": "Wind Road デモ動画"},
     "contact_h": {"ko": "📬 Contact", "en": "📬 Contact", "zh": "📬 联系方式", "ja": "📬 連絡先"},
     "contact": {
@@ -387,6 +390,9 @@ def build():
     o.append('<p align="center">\n  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&center=true&vCenter=true&width=700&lines=Physical+AI+Engineer;Robotics+%28ROS+2%29+%C3%97+AI;Embodied+AI+%C2%B7+Cobot+Control+%C2%B7+Reinforcement+Learning;AI+Modeling+%C2%B7+LLM+Services+%C2%B7+Full-Stack+Web;Doosan+ROKEY+Bootcamp" />\n</p>')
     o.append("")
     o.append(f'<p align="center">\n  <img src="https://komarev.com/ghpvc/?username={USER}&label=Profile%20views&color=0e75b6&style=flat" />\n  <img src="https://img.shields.io/github/followers/{USER}?label=Followers&style=social" />\n  <img src="https://img.shields.io/github/stars/{USER}?label=Stars&style=social" />\n</p>')
+    o.append("")
+    portfolio_alt = T["portfolio_link"][SHARED]
+    o.append(f'<p align="center">\n  <a href="{PORTFOLIO_URL}"><img src="https://img.shields.io/badge/Portfolio-Visit%20website-6439F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="{portfolio_alt}" /></a>\n</p>')
     o += ["", "---", "", lang_hint(), ""]
     for lang in LANGS:
         o += lang_block(lang)
@@ -406,9 +412,10 @@ def build():
           f'    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/{USER}/{USER}/output/github-contribution-grid-snake.svg" />',
           f'    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/{USER}/{USER}/output/github-contribution-grid-snake.svg" />',
           "  </picture>", "</div>", "", "---", "",
-          f"## {T['links_h'][SHARED]}", f"- 🐙 [GitHub](https://github.com/{USER})",
+          f"## {T['links_h'][SHARED]}", f"- 🗂️ [{T['portfolio_link'][SHARED]}]({PORTFOLIO_URL})",
+          f"- 🐙 [GitHub](https://github.com/{USER})",
           f"- 🎬 [{T['demo_link'][SHARED]}](https://youtu.be/RzQJm9uAX0c)",
-          "<!-- 포트폴리오 사이트, LinkedIn 링크는 준비되면 scripts/build_readme.py에서 추가 -->",
+          "<!-- LinkedIn 링크는 준비되면 scripts/build_readme.py에서 추가 -->",
           "", "---", "", f"## {T['contact_h'][SHARED]}",
           "📧 **Email**: herofactorycjw1998@gmail.com  ", T["contact"][SHARED], "", "---", "",
           f'<p align="center">\n  <img src="https://capsule-render.vercel.app/api?type=rect&color={GRADIENT}&height=40&section=footer&text=&fontSize=0" width="100%"/>\n</p>', ""]
