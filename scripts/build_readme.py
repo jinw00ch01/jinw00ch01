@@ -19,7 +19,7 @@ SHARED = "en"  # 언어 블록 밖 공통 영역에 쓰는 언어
 LANG_NAMES = {"ko": "한국어", "en": "English", "zh": "中文", "ja": "日本語"}
 GRADIENT = "0:E34C26,10:DA5B0B,30:C6538C,75:3572A5,100:A371F7"
 # 포트폴리오 사이트 주소. 커스텀 도메인을 붙이면 이 값만 바꾸고 다시 생성한다.
-PORTFOLIO_URL = "https://jin-w00-ch01-portfolio.vercel.app"
+PORTFOLIO_URL = "https://jinw00ch01.com"
 
 T = {
     "tagline": {
