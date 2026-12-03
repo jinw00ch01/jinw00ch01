@@ -655,7 +655,13 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 ---
 
 ## 🔥 Activity Graph
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jinw00ch01&theme=radical&bg_color=ffffff&color=6439F7&line=bd93f9&point=f8f8f2&area=true&hide_border=true)](#)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jinw00ch01/jinw00ch01/output/activity-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jinw00ch01/jinw00ch01/output/activity-graph.svg" />
+    <img alt="jinw00ch01 contribution activity graph" src="https://raw.githubusercontent.com/jinw00ch01/jinw00ch01/output/activity-graph.svg" width="100%" />
+  </picture>
+</div>
 
 ---
 
