@@ -5,6 +5,7 @@
 내용을 고칠 때는 이 파일의 문구를 고친 뒤 `python3 scripts/build_readme.py`를 실행한다.
 README.md 한 파일 안에 언어별 접이식 블록(<details>)이 만들어진다. 순서는 English, 한국어, 中文, 日本語이고 English만 펼쳐진 상태로 시작한다.
 소개와 프로젝트 설명은 언어별 블록에, Tech Stack 등 언어와 무관한 부분은 아래에 한 번만 둔다.
+포트폴리오 사이트 배너 assets/portfolio-{en,ko,zh,ja}.svg 도 이 스크립트가 함께 만든다. 영어 배너는 맨 위 공통 영역에, 나머지는 각 언어 블록 첫머리에 들어간다.
 규칙: 프로젝트 설명에는 구체적인 수치를 넣지 않는다.
 문체: 문장마다 새 사실을 담고, 굵은 글씨로 꾸미거나 줄표(—)로 이어 붙이지 않는다. 제목의 구분은 콜론으로 한다.
 """
@@ -74,6 +75,10 @@ T = {
     "stack_h": {"ko": "🛠️ Tech Stack", "en": "🛠️ Tech Stack", "zh": "🛠️ 技术栈", "ja": "🛠️ 技術スタック"},
     "links_h": {"ko": "🔗 Links", "en": "🔗 Links", "zh": "🔗 链接", "ja": "🔗 リンク"},
     "portfolio_link": {"ko": "포트폴리오 사이트", "en": "Portfolio website", "zh": "作品集网站", "ja": "ポートフォリオサイト"},
+    # 포트폴리오 배너(assets/portfolio-*.svg) 문구
+    "banner_label": {"ko": "포트폴리오 사이트", "en": "PORTFOLIO WEBSITE", "zh": "作品集网站", "ja": "ポートフォリオサイト"},
+    "banner_sub": {"ko": "프로젝트 · 기술 스택 · 연락처", "en": "Projects · Skills · Contact", "zh": "项目 · 技术栈 · 联系方式", "ja": "プロジェクト · 技術スタック · 連絡先"},
+    "banner_cta": {"ko": "사이트 바로가기", "en": "Visit website", "zh": "访问网站", "ja": "サイトを見る"},
     "demo_link": {"ko": "Wind Road 시연영상", "en": "Wind Road demo video", "zh": "Wind Road 演示视频", "ja": "Wind Road デモ動画"},
     "contact_h": {"ko": "📬 Contact", "en": "📬 Contact", "zh": "📬 联系方式", "ja": "📬 連絡先"},
     "contact": {
@@ -344,12 +349,109 @@ def badge(label, color, logo):
     return f'  <img src="https://img.shields.io/badge/{label}-{color}?style=for-the-badge{logo_part}" />'
 
 
+BANNER_FONTS = {
+    "en": "'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif",
+    "ko": "'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', 'Segoe UI', sans-serif",
+    "zh": "'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', 'Segoe UI', sans-serif",
+    "ja": "'Hiragino Sans', 'Yu Gothic', 'Meiryo', 'Noto Sans JP', 'Noto Sans CJK JP', 'Segoe UI', sans-serif",
+}
+
+
+def banner_path(lang):
+    return f"assets/portfolio-{lang}.svg"
+
+
+def banner_svg(lang):
+    """포트폴리오 사이트로 가는 큰 배너(SVG)를 만든다. 색은 머리말 물결과 같은 그라데이션을 쓴다."""
+    domain = PORTFOLIO_URL.split("://", 1)[-1].rstrip("/")
+    stops = "\n".join(
+        f'      <stop offset="{int(p) / 100:g}" stop-color="#{c}"/>'
+        for p, c in (s.split(":") for s in GRADIENT.split(","))
+    )
+    font = BANNER_FONTS[lang]
+    spacing = "3" if lang == "en" else "1"
+    langs = " · ".join(LANG_NAMES[l] for l in LANGS)
+    label, sub, cta = T["banner_label"][lang], T["banner_sub"][lang], T["banner_cta"][lang]
+    # 버튼: 흰 알약 모양 + 오른쪽 보라색 원 안의 화살표
+    bx, by, bw, bh = 616, 66, 232, 60
+    cx, cy = bx + bw - 32, by + bh // 2
+    tx = bx + (bw - 52) // 2
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" xml:lang="{lang}" width="880" height="200" viewBox="0 0 880 200" role="img" aria-labelledby="t">
+  <title id="t">{T['portfolio_link'][lang]}: {domain}</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+{stops}
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="880" height="200" rx="24"/></clipPath>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="880" height="200" fill="url(#bg)"/>
+    <rect width="880" height="200" fill="#0d1117" opacity="0.22"/>
+    <circle cx="830" cy="-10" r="130" fill="#fff" opacity="0.08"/>
+    <circle cx="560" cy="230" r="110" fill="#fff" opacity="0.06"/>
+    <rect x="-300" y="-60" width="160" height="320" fill="url(#shine)" transform="skewX(-20)">
+      <animate attributeName="x" values="-300;1150;1150" keyTimes="0;0.45;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g filter="url(#sh)">
+    <circle cx="96" cy="100" r="50" fill="#fff"/>
+  </g>
+  <g transform="translate(96 100)" fill="none" stroke="#6439F7" stroke-width="3.5" stroke-linecap="round">
+    <circle r="26"/>
+    <ellipse rx="11" ry="26"/>
+    <path d="M-26 0H26M-22.5 -13H22.5M-22.5 13H22.5"/>
+  </g>
+  <g font-family="{font}" fill="#fff">
+    <text x="174" y="62" font-size="16" font-weight="700" letter-spacing="{spacing}" opacity="0.9">{label}</text>
+    <text x="172" y="116" font-size="48" font-weight="800">{domain}</text>
+    <text x="174" y="152" font-size="18" opacity="0.92">{sub}</text>
+  </g>
+  <rect x="{bx}" y="{by}" width="{bw}" height="{bh}" rx="{bh // 2}" fill="none" stroke="#fff" stroke-width="2">
+    <animate attributeName="x" values="{bx};{bx - 10}" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="{by};{by - 10}" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="{bw};{bw + 20}" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="height" values="{bh};{bh + 20}" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="rx" values="{bh // 2};{bh // 2 + 10}" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.8;0" dur="2s" repeatCount="indefinite"/>
+  </rect>
+  <g filter="url(#sh)">
+    <rect x="{bx}" y="{by}" width="{bw}" height="{bh}" rx="{bh // 2}" fill="#fff"/>
+  </g>
+  <text x="{tx}" y="{cy + 7}" text-anchor="middle" font-family="{font}" font-size="20" font-weight="700" fill="#6439F7">{cta}</text>
+  <circle cx="{cx}" cy="{cy}" r="21" fill="#6439F7"/>
+  <g transform="translate({cx} {cy})">
+    <path d="M-8 0H8M2 -6.5L8 0L2 6.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="translate" values="-2 0;3 0;-2 0" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="{bx + bw // 2}" y="158" text-anchor="middle" font-family="{BANNER_FONTS['ko']}" font-size="13" fill="#fff" opacity="0.85">{langs}</text>
+</svg>
+"""
+
+
+def banner(lang):
+    """README에 넣는 배너 링크 한 줄."""
+    alt = f"{T['portfolio_link'][lang]}: {PORTFOLIO_URL.split('://', 1)[-1]}"
+    return f'<p align="center">\n  <a href="{PORTFOLIO_URL}"><img src="{banner_path(lang)}" width="100%" alt="{alt}" /></a>\n</p>'
+
+
 def lang_block(lang):
     """한 언어의 소개와 프로젝트 설명을 접이식 블록으로 만든다."""
     o = ["<details open>" if lang == DEFAULT_LANG else "<details>",
          f"<summary><b>🌐 {LANG_NAMES[lang]}</b></summary>", "",
-         f'<h3 align="center"><i>"{T["tagline"][lang]}"</i></h3>', "",
-         f"## {T['about_h'][lang]}", ""]
+         f'<h3 align="center"><i>"{T["tagline"][lang]}"</i></h3>', ""]
+    # 공통 영역 맨 위에 같은 언어(SHARED) 배너가 이미 있으므로 그 언어 블록에서는 빼고, 나머지 언어 블록에 각자 언어 배너를 넣는다.
+    if lang != SHARED:
+        o += [banner(lang), ""]
+    o += [f"## {T['about_h'][lang]}", ""]
     o += [f"- {line}" for line in T["about"][lang]]
     o += ["", f"## {T['projects_h'][lang]}", ""]
     for sec in SECTORS:
@@ -391,8 +493,7 @@ def build():
     o.append("")
     o.append(f'<p align="center">\n  <img src="https://komarev.com/ghpvc/?username={USER}&label=Profile%20views&color=0e75b6&style=flat" />\n  <img src="https://img.shields.io/github/followers/{USER}?label=Followers&style=social" />\n  <img src="https://img.shields.io/github/stars/{USER}?label=Stars&style=social" />\n</p>')
     o.append("")
-    portfolio_alt = T["portfolio_link"][SHARED]
-    o.append(f'<p align="center">\n  <a href="{PORTFOLIO_URL}"><img src="https://img.shields.io/badge/Portfolio-Visit%20website-6439F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="{portfolio_alt}" /></a>\n</p>')
+    o.append(banner(SHARED))
     o += ["", "---", "", lang_hint(), ""]
     for lang in LANGS:
         o += lang_block(lang)
@@ -412,7 +513,8 @@ def build():
           f'    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/{USER}/{USER}/output/github-contribution-grid-snake.svg" />',
           f'    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/{USER}/{USER}/output/github-contribution-grid-snake.svg" />',
           "  </picture>", "</div>", "", "---", "",
-          f"## {T['links_h'][SHARED]}", f"- 🗂️ [{T['portfolio_link'][SHARED]}]({PORTFOLIO_URL})",
+          f"## {T['links_h'][SHARED]}",
+          f"- 🗂️ [{T['portfolio_link'][SHARED]}: {PORTFOLIO_URL.split('://', 1)[-1]}]({PORTFOLIO_URL})",
           f"- 🐙 [GitHub](https://github.com/{USER})",
           f"- 🎬 [{T['demo_link'][SHARED]}](https://youtu.be/RzQJm9uAX0c)",
           "<!-- LinkedIn 링크는 준비되면 scripts/build_readme.py에서 추가 -->",
@@ -423,6 +525,10 @@ def build():
 
 
 if __name__ == "__main__":
+    os.makedirs(os.path.join(ROOT, "assets"), exist_ok=True)
+    for lang in LANGS:
+        with open(os.path.join(ROOT, banner_path(lang)), "w", encoding="utf-8") as f:
+            f.write(banner_svg(lang))
     with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as f:
         f.write(build())
-    print("wrote README.md")
+    print("wrote README.md and assets/portfolio-*.svg")

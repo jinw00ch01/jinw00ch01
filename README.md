@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jinw00ch01.com"><img src="https://img.shields.io/badge/Portfolio-Visit%20website-6439F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" /></a>
+  <a href="https://jinw00ch01.com"><img src="assets/portfolio-en.svg" width="100%" alt="Portfolio website: jinw00ch01.com" /></a>
 </p>
 
 ---
@@ -171,6 +171,10 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 
 <h3 align="center"><i>"로봇에 지능을 입히는 Physical AI 공학자 · Robotics × AI"</i></h3>
 
+<p align="center">
+  <a href="https://jinw00ch01.com"><img src="assets/portfolio-ko.svg" width="100%" alt="포트폴리오 사이트: jinw00ch01.com" /></a>
+</p>
+
 ## 💖 About Me
 
 - 🤖 로봇과 AI를 결합하는 Physical AI 공학자를 목표로 하고 있습니다.
@@ -310,6 +314,10 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 
 <h3 align="center"><i>"为机器人赋予智能的 Physical AI 工程师 · Robotics × AI"</i></h3>
 
+<p align="center">
+  <a href="https://jinw00ch01.com"><img src="assets/portfolio-zh.svg" width="100%" alt="作品集网站: jinw00ch01.com" /></a>
+</p>
+
 ## 💖 关于我
 
 - 🤖 我的目标是成为把机器人和 AI 结合起来的 Physical AI 工程师。
@@ -448,6 +456,10 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 <summary><b>🌐 日本語</b></summary>
 
 <h3 align="center"><i>"ロボットに知能を与える Physical AI エンジニア · Robotics × AI"</i></h3>
+
+<p align="center">
+  <a href="https://jinw00ch01.com"><img src="assets/portfolio-ja.svg" width="100%" alt="ポートフォリオサイト: jinw00ch01.com" /></a>
+</p>
 
 ## 💖 自己紹介
 
@@ -659,7 +671,7 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 ---
 
 ## 🔗 Links
-- 🗂️ [Portfolio website](https://jinw00ch01.com)
+- 🗂️ [Portfolio website: jinw00ch01.com](https://jinw00ch01.com)
 - 🐙 [GitHub](https://github.com/jinw00ch01)
 - 🎬 [Wind Road demo video](https://youtu.be/RzQJm9uAX0c)
 <!-- LinkedIn 링크는 준비되면 scripts/build_readme.py에서 추가 -->
