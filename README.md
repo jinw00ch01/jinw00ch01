@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jinw00ch01.com"><img src="assets/portfolio-en.svg" width="100%" alt="Portfolio website: jinw00ch01.com" /></a>
+  <a href="https://jinw00ch01.com"><img src="https://raw.githubusercontent.com/jinw00ch01/jinw00ch01/main/assets/portfolio-en.svg" width="100%" alt="Portfolio website: jinw00ch01.com" /></a>
 </p>
 
 ---
@@ -172,7 +172,7 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 <h3 align="center"><i>"로봇에 지능을 입히는 Physical AI 공학자 · Robotics × AI"</i></h3>
 
 <p align="center">
-  <a href="https://jinw00ch01.com"><img src="assets/portfolio-ko.svg" width="100%" alt="포트폴리오 사이트: jinw00ch01.com" /></a>
+  <a href="https://jinw00ch01.com"><img src="https://raw.githubusercontent.com/jinw00ch01/jinw00ch01/main/assets/portfolio-ko.svg" width="100%" alt="포트폴리오 사이트: jinw00ch01.com" /></a>
 </p>
 
 ## 💖 About Me
@@ -315,7 +315,7 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 <h3 align="center"><i>"为机器人赋予智能的 Physical AI 工程师 · Robotics × AI"</i></h3>
 
 <p align="center">
-  <a href="https://jinw00ch01.com"><img src="assets/portfolio-zh.svg" width="100%" alt="作品集网站: jinw00ch01.com" /></a>
+  <a href="https://jinw00ch01.com"><img src="https://raw.githubusercontent.com/jinw00ch01/jinw00ch01/main/assets/portfolio-zh.svg" width="100%" alt="作品集网站: jinw00ch01.com" /></a>
 </p>
 
 ## 💖 关于我
@@ -458,7 +458,7 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 <h3 align="center"><i>"ロボットに知能を与える Physical AI エンジニア · Robotics × AI"</i></h3>
 
 <p align="center">
-  <a href="https://jinw00ch01.com"><img src="assets/portfolio-ja.svg" width="100%" alt="ポートフォリオサイト: jinw00ch01.com" /></a>
+  <a href="https://jinw00ch01.com"><img src="https://raw.githubusercontent.com/jinw00ch01/jinw00ch01/main/assets/portfolio-ja.svg" width="100%" alt="ポートフォリオサイト: jinw00ch01.com" /></a>
 </p>
 
 ## 💖 自己紹介

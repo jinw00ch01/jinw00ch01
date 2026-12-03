@@ -440,7 +440,9 @@ def banner_svg(lang):
 def banner(lang):
     """README에 넣는 배너 링크 한 줄."""
     alt = f"{T['portfolio_link'][lang]}: {PORTFOLIO_URL.split('://', 1)[-1]}"
-    return f'<p align="center">\n  <a href="{PORTFOLIO_URL}"><img src="{banner_path(lang)}" width="100%" alt="{alt}" /></a>\n</p>'
+    # 상대 경로 대신 main 브랜치의 raw 주소를 쓴다. 프로필 페이지에서도 확실히 보이게 하려고(스네이크 SVG와 같은 방식).
+    src = f"https://raw.githubusercontent.com/{USER}/{USER}/main/{banner_path(lang)}"
+    return f'<p align="center">\n  <a href="{PORTFOLIO_URL}"><img src="{src}" width="100%" alt="{alt}" /></a>\n</p>'
 
 
 def lang_block(lang):
