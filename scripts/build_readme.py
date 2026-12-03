@@ -508,8 +508,13 @@ def build():
         else:
             o.append(f'  <img src="https://skillicons.dev/icons?i={data}" height="48" />')
         o += ["</p>", ""]
-    o += ["---", "", "## 🔥 Activity Graph",
-          f"[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username={USER}&theme=radical&bg_color=ffffff&color=6439F7&line=bd93f9&point=f8f8f2&area=true&hide_border=true)](#)",
+    # 활동 그래프는 외부 서비스 대신 scripts/activity_graph.py가 Actions에서 만들어 output 브랜치에 올린 SVG를 쓴다.
+    out = f"https://raw.githubusercontent.com/{USER}/{USER}/output"
+    o += ["---", "", "## 🔥 Activity Graph", '<div align="center">', "  <picture>",
+          f'    <source media="(prefers-color-scheme: dark)" srcset="{out}/activity-graph-dark.svg" />',
+          f'    <source media="(prefers-color-scheme: light)" srcset="{out}/activity-graph.svg" />',
+          f'    <img alt="{USER} contribution activity graph" src="{out}/activity-graph.svg" width="100%" />',
+          "  </picture>", "</div>",
           "", "---", "", "## 🐍 Contribution Snake", '<div align="center">', "  <picture>",
           f'    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/{USER}/{USER}/output/github-contribution-grid-snake-dark.svg" />',
           f'    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/{USER}/{USER}/output/github-contribution-grid-snake.svg" />',
