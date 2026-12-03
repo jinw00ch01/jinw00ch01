@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ja" width="880" height="200" viewBox="0 0 880 200" role="img" aria-labelledby="t">
+  <title id="t">ポートフォリオサイト: jinw00ch01.com</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E34C26"/>
+      <stop offset="0.1" stop-color="#DA5B0B"/>
+      <stop offset="0.3" stop-color="#C6538C"/>
+      <stop offset="0.75" stop-color="#3572A5"/>
+      <stop offset="1" stop-color="#A371F7"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="880" height="200" rx="24"/></clipPath>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="880" height="200" fill="url(#bg)"/>
+    <rect width="880" height="200" fill="#0d1117" opacity="0.22"/>
+    <circle cx="830" cy="-10" r="130" fill="#fff" opacity="0.08"/>
+    <circle cx="560" cy="230" r="110" fill="#fff" opacity="0.06"/>
+    <rect x="-300" y="-60" width="160" height="320" fill="url(#shine)" transform="skewX(-20)">
+      <animate attributeName="x" values="-300;1150;1150" keyTimes="0;0.45;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g filter="url(#sh)">
+    <circle cx="96" cy="100" r="50" fill="#fff"/>
+  </g>
+  <g transform="translate(96 100)" fill="none" stroke="#6439F7" stroke-width="3.5" stroke-linecap="round">
+    <circle r="26"/>
+    <ellipse rx="11" ry="26"/>
+    <path d="M-26 0H26M-22.5 -13H22.5M-22.5 13H22.5"/>
+  </g>
+  <g font-family="'Hiragino Sans', 'Yu Gothic', 'Meiryo', 'Noto Sans JP', 'Noto Sans CJK JP', 'Segoe UI', sans-serif" fill="#fff">
+    <text x="174" y="62" font-size="16" font-weight="700" letter-spacing="1" opacity="0.9">ポートフォリオサイト</text>
+    <text x="172" y="116" font-size="48" font-weight="800">jinw00ch01.com</text>
+    <text x="174" y="152" font-size="18" opacity="0.92">プロジェクト · 技術スタック · 連絡先</text>
+  </g>
+  <rect x="616" y="66" width="232" height="60" rx="30" fill="none" stroke="#fff" stroke-width="2">
+    <animate attributeName="x" values="616;606" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="66;56" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="232;252" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="height" values="60;80" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="rx" values="30;40" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.8;0" dur="2s" repeatCount="indefinite"/>
+  </rect>
+  <g filter="url(#sh)">
+    <rect x="616" y="66" width="232" height="60" rx="30" fill="#fff"/>
+  </g>
+  <text x="706" y="103" text-anchor="middle" font-family="'Hiragino Sans', 'Yu Gothic', 'Meiryo', 'Noto Sans JP', 'Noto Sans CJK JP', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#6439F7">サイトを見る</text>
+  <circle cx="816" cy="96" r="21" fill="#6439F7"/>
+  <g transform="translate(816 96)">
+    <path d="M-8 0H8M2 -6.5L8 0L2 6.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="translate" values="-2 0;3 0;-2 0" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="732" y="158" text-anchor="middle" font-family="'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', 'Segoe UI', sans-serif" font-size="13" fill="#fff" opacity="0.85">English · 한국어 · 中文 · 日本語</text>
+</svg>
