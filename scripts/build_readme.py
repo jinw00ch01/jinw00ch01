@@ -491,7 +491,7 @@ def build():
     o.append("")
     o.append(f'<h1 align="center">🤖 {USER} | Physical AI Engineer 🦾</h1>')
     o.append("")
-    o.append('<p align="center">\n  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&center=true&vCenter=true&width=700&lines=Physical+AI+Engineer;Robotics+%28ROS+2%29+%C3%97+AI;Embodied+AI+%C2%B7+Cobot+Control+%C2%B7+Reinforcement+Learning;AI+Modeling+%C2%B7+LLM+Services+%C2%B7+Full-Stack+Web;Doosan+ROKEY+Bootcamp" />\n</p>')
+    o.append('<p align="center">\n  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&center=true&vCenter=true&width=700&lines=Physical+AI+Engineer;Robotics+%28ROS+2%29+%C3%97+AI;Embodied+AI+%C2%B7+Cobot+Control+%C2%B7+Reinforcement+Learning;AI+Modeling+%C2%B7+LLM+Services+%C2%B7+Full-Stack+Web" />\n</p>')
     o.append("")
     o.append(f'<p align="center">\n  <img src="https://komarev.com/ghpvc/?username={USER}&label=Profile%20views&color=0e75b6&style=flat" />\n  <img src="https://img.shields.io/github/followers/{USER}?label=Followers&style=social" />\n  <img src="https://img.shields.io/github/stars/{USER}?label=Stars&style=social" />\n</p>')
     o.append("")
