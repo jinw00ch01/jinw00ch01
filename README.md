@@ -66,7 +66,7 @@ Several rovers start on procedurally generated Mars terrain with no map. They fi
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
 
 #### 🤖 [ALFRED: autonomous escort robot for subway stations](https://github.com/jinw00ch01/Rokey_4th_Alfred)
-A multi-robot system that escorts passengers to their destination inside a subway station. Trips across floors work as a relay, with the robot on the next floor taking over at the elevator. The robot tracks the passenger with a marker and matches their walking pace. If it finds a fire, an injured person, or a hazardous object while on patrol, it switches to an emergency response and alerts staff. The system has patrol and escort navigation, depth-camera vision for hazard detection, a multilingual voice kiosk with a mode for visually impaired users and screens driven by the robot's state, a monitoring dashboard with a 3D view that also works off site, and a bridge between ROS and the web.
+A multi-robot system that escorts passengers to their destination inside a subway station. Trips across floors work as a relay, with the robot on the next floor taking over at the elevator. The robot tracks the passenger with a marker and matches their walking pace. If it finds a fire, an injured person, or a hazardous object while on patrol, it switches to an emergency response and alerts staff. The system is made up of patrol and escort navigation, depth-camera vision for hazard detection, a multilingual voice kiosk, a monitoring dashboard with a 3D view, and a bridge between ROS and the web. The kiosk has a mode for visually impaired users and its screens change with the robot's state. The dashboard and 3D view can also be opened off site.
 
 ↳ [Original team repository](https://github.com/sungyu-sung/rokey_alfred)
 
@@ -177,10 +177,10 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 
 ## 💖 About Me
 
-- 🤖 로봇과 AI를 결합하는 Physical AI 공학자를 목표로 하고 있습니다.
+- 🤖 로봇과 AI를 결합하는 Physical AI 공학자가 목표입니다.
 - 🦾 관심 분야는 로보틱스(ROS 2), 협동로봇 제어, Embodied AI, LLM·비전 응용입니다.
-- 🔧 인식에서 판단, 제어로 이어지는 로봇 파이프라인을 만들고, 그 위에서 돌아가는 AI 서비스도 만듭니다.
-- 🚀 두산로보틱스 ROKEY 부트캠프에서 Doosan 협동로봇, ROS 2, AI 기반 자동화를 다뤘습니다.
+- 🔧 인식에서 판단, 제어로 이어지는 로봇 파이프라인과 그 위에서 돌아가는 AI 서비스를 만듭니다.
+- 🚀 두산로보틱스 ROKEY 부트캠프에서 Doosan 협동로봇, ROS 2, AI를 활용한 자동화를 다뤘습니다.
 - 🏆 영상, 이미지, 텍스트, 정형 데이터를 다루는 AI 경진대회에 꾸준히 나가면서 모델링과 실험 운영을 익혔습니다.
 - 🌐 LLM 서비스와 웹 앱을 백엔드부터 배포까지 직접 만들어 봤습니다.
 - 🎓 학력: 한성대학교 컴퓨터공학과
@@ -192,31 +192,31 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 > 실제 협동로봇과 시뮬레이션에서 인식부터 판단, 제어까지 이어지도록 만든 프로젝트입니다.
 
 #### 🥞 [요정의 팬케이크 공방: 협동로봇 팬케이크 공정 자동화](https://github.com/jinw00ch01/ROKEY7_FIRST_PROJECT)
-협동로봇 한 대가 도구를 스스로 바꿔 끼우며 반죽을 올리는 단계부터 토핑까지 조리 공정을 진행합니다. 무른 반죽은 힘 제어와 컴플라이언스 제어로 다룹니다. 주문, 일시정지, 보호정지 후 복구는 웹 키오스크와 관리자 대시보드에서 처리합니다.
+협동로봇 한 대가 도구를 스스로 바꿔 끼우며 반죽을 올리는 단계부터 토핑까지 조리합니다. 무른 반죽은 힘 제어와 컴플라이언스 제어로 다룹니다. 주문, 일시정지, 보호정지 후 복구는 웹 키오스크와 관리자 대시보드에서 처리합니다.
 
 `ROS 2 Humble` · `Python` · `Doosan M0609` · `Firebase` · `Force / Compliance Control`
 
 #### 🥜 [음성 주문 견과류 Pick & Place 협동로봇 시스템](https://github.com/jinw00ch01/ROKEY7_SECOND_PROJECT)
-말로 주문하면 협동로봇이 견과류를 종류별로 집어 컨베이어로 내보냅니다. 파지 방향은 회전 박스(OBB) 검출 결과로 정하고, 서로 붙은 알은 밀어서 떼어 낸 뒤 집으며, 떨어뜨린 만큼은 다시 세어 채워 넣습니다. 음성 대화 웹, 실시간 데이터베이스, 인식, 작업 관리, 로봇 제어, 컨베이어가 모두 하나의 ROS 2 시스템 안에서 함께 돌아갑니다.
+말로 주문하면 협동로봇이 견과류를 종류별로 집어 컨베이어로 내보냅니다. 파지 방향은 회전 박스(OBB) 검출 결과로 정하고, 서로 붙은 알은 밀어서 떼어 낸 뒤 집으며, 떨어뜨린 만큼은 다시 세어 채워 넣습니다. 음성 대화 웹, 실시간 데이터베이스, 인식, 작업 관리, 로봇 제어, 컨베이어가 하나의 ROS 2 시스템으로 함께 돌아갑니다.
 
 `ROS 2` · `YOLOv8-OBB` · `RealSense` · `Whisper` · `Supabase` · `React + Three.js`
 
 #### 🪐 [SuperDOGE: 화성 자원 채취 로버 자율 임무 스택](https://github.com/jinw00ch01/SuperDOGE)
-절차 생성된 화성 지형에서 로버 여러 대가 지도 없이 출발해 광물을 찾고, 로봇 팔로 집어 실은 뒤 기지로 돌아옵니다. 팀 프로젝트를 이어받아 혼자 개선했습니다. 시연용 임시방편을 센서 기반 지도 작성, 마찰만으로 들어 올리는 파지, 직접 구현한 PPO 강화학습 정책으로 바꿨고, 원본과 같은 조건에서 다시 측정해 나아진 것을 확인했습니다.
+절차적으로 생성한 화성 지형에서 로버 여러 대가 지도 없이 출발해 광물을 찾고, 로봇 팔로 집어 실은 뒤 기지로 돌아옵니다. 팀 프로젝트를 이어받아 혼자 개선했습니다. 시연용 임시방편은 센서로 만드는 지도, 마찰만으로 들어 올리는 파지, 직접 구현한 PPO 강화학습 정책으로 바꿨습니다. 원본과 같은 조건에서 다시 측정해 나아진 것도 확인했습니다.
 
 ↳ [원본 팀 프로젝트](https://github.com/sungyu-sung/a-2_isaac)
 
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
 
 #### 🤖 [ALFRED: 지하철 자율주행 에스코트 로봇](https://github.com/jinw00ch01/Rokey_4th_Alfred)
-지하철역에서 승객을 목적지까지 데려다주는 다중 로봇 에스코트 시스템입니다. 층을 옮겨야 하면 엘리베이터에서 그 층의 로봇이 승객을 이어받는 릴레이 방식으로 안내합니다. 로봇은 마커로 승객을 따라가며 걸음 속도에 맞춰 움직이고, 순찰 중 화재나 부상자, 위험물을 발견하면 비상 대응에 들어가 관리자에게 알립니다. 순찰·에스코트 주행, 깊이 카메라로 이상 상황을 찾는 비전, 시각장애인 모드가 있고 로봇 상태에 따라 화면이 바뀌는 다국어 음성 키오스크, 현장 밖에서도 볼 수 있는 관제 대시보드와 3D 관제 화면, ROS와 웹을 잇는 브릿지로 이루어져 있습니다.
+지하철역에서 로봇 여러 대가 승객을 목적지까지 데려다주는 에스코트 시스템입니다. 층을 옮겨야 하면 도착하는 층의 로봇이 엘리베이터에서 승객을 이어받는 릴레이 방식으로 안내합니다. 로봇은 마커로 승객을 따라가며 걸음 속도에 맞춰 움직이고, 순찰 중 화재나 부상자, 위험물을 발견하면 비상 대응에 들어가 관리자에게 알립니다. 구성은 순찰·에스코트 주행, 깊이 카메라로 이상 상황을 찾는 비전, 다국어 음성 키오스크, 관제 대시보드와 3D 관제 화면, ROS와 웹을 잇는 브릿지입니다. 키오스크에는 시각장애인 모드가 있고 로봇 상태에 따라 화면이 바뀌며, 관제 대시보드와 3D 관제 화면은 현장 밖에서도 볼 수 있습니다.
 
 ↳ [원본 팀 저장소](https://github.com/sungyu-sung/rokey_alfred)
 
 `ROS 2` · `Nav2 / AMCL` · `YOLO` · `ArUco` · `rosbridge` · `WebSocket` · `WebRTC` · `React + TypeScript` · `Flask` · `Supabase`
 
 #### 🎛️ [DR Pendant Studio: 로봇 티칭펜던트 UI 데모](https://github.com/jinw00ch01/robot-teaching-pendant-ui)
-산업용 로봇 컨트롤러의 운전 흐름을 참고해 만든 티칭펜던트 UI입니다. 운전 모드 전환, 서보·비상정지 인터록, 좌표계별 JOG 조작, I/O 모니터링, 프로그램 실행을 한 화면에서 다루며, 안전 상태에 따라 조작이 제한됩니다.
+산업용 로봇 컨트롤러의 운전 흐름을 참고해 만든 티칭펜던트 UI입니다. 운전 모드 전환, 서보·비상정지 인터록, 좌표계별 JOG 조작, I/O 모니터링, 프로그램 실행을 한 화면에서 다루고, 안전 상태에 따라 조작을 제한합니다.
 
 `C#` · `WinForms` · `Safety Interlock` · `JOG` · `Digital I/O`
 
@@ -232,32 +232,32 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 > 영상, 이미지, 텍스트, 정형 데이터를 다룬 모델링 작업입니다. 문제와 검증 방법을 먼저 정하고, 한정된 자원 안에서 실험을 돌렸습니다.
 
 #### 🚘 [DACON AFDA 챌린지: 블랙박스 영상 고의사고 분석 AI](https://github.com/jinw00ch01/Dacon_AFDA_Challenge)
-블랙박스 영상을 보고 재촬영 여부, 충돌과 끼어들기 시점, 자차의 주행 상태를 판단하는 추론 코드를 만들었습니다. 학습한 모델에 움직임 기반 규칙을 함께 썼습니다. 제출 기회가 적어서 한 번에 하나씩만 바꾸고, 점수가 떨어지면 되돌리는 식으로 점수를 올렸습니다. 작업은 AI 코딩 에이전트들에게 나눠 맡기고, 방향과 제출은 제가 정했습니다.
+블랙박스 영상을 보고 재촬영 여부, 충돌과 끼어들기 시점, 자차의 주행 상태를 판단하는 추론 코드를 만들었습니다. 학습한 모델에 움직임을 보고 판단하는 규칙을 함께 썼습니다. 제출 기회가 적어서 한 번에 하나만 바꾸고, 점수가 떨어지면 되돌리는 식으로 조금씩 올렸습니다. 작업은 AI 코딩 에이전트들에게 나눠 맡기고, 방향과 제출은 제가 정했습니다.
 
 `PyTorch` · `MViTv2` · `ResNet` · `Optical Flow` · `Offline Code Submission`
 
 #### 🎞️ [DACON 인하 AI 챌린지: 로봇 미래 행동 영상 생성 (월드 모델)](https://github.com/jinw00ch01/Dacon_RobotWorldModel_ActionVideo)
-첫 프레임과 로봇 관절 행동을 받아 그 뒤의 영상을 만들어 내는 월드 모델 과제입니다. 노트북 GPU 한 대로 사전학습된 영상 생성 모델을 행동 조건에 맞게 미세조정했습니다. 역동역학 모델로 채점하는 자체 평가기와 홀드아웃을 만들고, 판정 기준을 미리 정해 둔 상태에서 제출 후보를 골랐습니다.
+첫 프레임과 로봇 관절 행동을 받아 그 뒤의 영상을 만들어 내는 월드 모델 과제입니다. 노트북 GPU 한 대로, 사전학습된 영상 생성 모델이 행동을 조건으로 받도록 미세조정했습니다. 역동역학 모델로 채점하는 자체 평가기와 홀드아웃을 만들고, 판정 기준을 미리 정해 둔 뒤 제출 후보를 골랐습니다.
 
 `PyTorch` · `diffusers` · `Cosmos-Predict` · `LoRA` · `Inverse Dynamics Model`
 
 #### 🔬 [합성 미세구조 이미지 경도 예측 해커톤](https://github.com/jinw00ch01/microstructure-hardness-prediction)
-합성 미세구조 이미지 한 장으로 경도 값을 예측하는 회귀 과제입니다. 학습 데이터가 적고 이미지 노이즈가 심해서 특징 공학, 사전학습 임베딩, CNN, 앙상블을 나란히 실험했습니다. 모든 모델을 같은 검증 규약으로 평가해 교차검증 점수를 믿고 판단할 수 있게 했고, 남은 오차가 어디서 오는지도 분석해 보고서로 정리했습니다.
+합성 미세구조 이미지 한 장으로 경도 값을 예측하는 회귀 과제입니다. 학습 데이터가 적고 이미지 노이즈가 심해서 특징 공학, 사전학습 임베딩, CNN, 앙상블을 나란히 실험했습니다. 모든 모델을 같은 검증 절차로 평가해 교차검증 점수를 믿고 판단할 수 있게 했습니다. 남은 오차가 어디서 오는지도 분석해 보고서로 정리했습니다.
 
 `PyTorch` · `GBM` · `Pretrained Embeddings` · `CNN` · `Nested CV` · `Blending`
 
 #### 🚢 [DACON 선박 식별 챌린지](https://github.com/jinw00ch01/vessel_identification_challenge)
-입항 기록마다 공식 선박 카탈로그에서 같은 선박을 찾아 짝지어야 하는 과제입니다. 선박 이름이 한글 음차, 약어, 오탈자로 적혀 있어서 발음 키와 편집 거리로 후보를 모았고, 랭킹 모델이 이름, 톤수, 선종, 국적이 얼마나 맞는지 점수를 매기게 했습니다. 제출 결과를 진단에도 써서 행 종류별 정확도를 거꾸로 계산해 냈습니다.
+입항 기록마다 공식 선박 카탈로그에서 같은 선박을 찾아 짝지어야 하는 과제입니다. 선박 이름이 한글 음차, 약어, 오탈자로 적힌 경우가 많아서 발음 키와 편집 거리로 후보를 모았고, 랭킹 모델이 이름, 톤수, 선종, 국적이 얼마나 맞는지 점수를 매기게 했습니다. 제출 결과를 진단에도 써서 행 종류별 정확도를 거꾸로 계산해 냈습니다.
 
 `LightGBM LambdaRank` · `String Matching` · `Unicode Normalization` · `Group CV`
 
 #### 📈 [뉴스·SNS 기반 간접 투자 인사이트 시스템](https://github.com/jinw00ch01/Stock_Emotional_Analysis)
-뉴스와 영향력 있는 인물의 발언이 주가를 어떻게 움직이는지 살펴본 팀 프로젝트입니다. 뉴스와 트윗을 모아 감정분석을 하고, 각 항목을 그 뒤의 주가 변동과 묶어 학습 데이터를 만든 다음 시계열 모델을 학습했습니다. 기업명을 넣으면 최신 뉴스의 감정과 조언을 보여 주는 웹 화면도 있습니다.
+뉴스와 영향력 있는 인물의 발언이 주가를 어떻게 움직이는지 살펴본 팀 프로젝트입니다. 뉴스와 트윗을 모아 감정분석을 하고, 각 항목을 그 뒤의 주가 변동과 묶어 학습 데이터를 만든 다음 시계열 모델을 학습시켰습니다. 기업명을 넣으면 최신 뉴스의 감정과 조언을 보여 주는 웹 화면도 있습니다.
 
 `FinBERT` · `VADER` · `LSTM` · `yfinance` · `Finnhub API` · `Pandas`
 
 #### 🕵️ [생성형 AI 텍스트 판별 챌린지](https://github.com/jinw00ch01/2025_SW_Centered_AI_Division)
-한 문단이 사람이 쓴 글인지 생성형 AI가 쓴 글인지 가려내는 한국어 과제입니다. 라벨은 글 전체 단위로 주어지는데 평가는 문단 단위로 이뤄져서, 문서와 문단을 계층으로 나눠 모델링했습니다. 한국어에 맞춘 특징을 만들고, 트랜스포머와 부스팅 모델을 앙상블했습니다.
+한 문단을 사람이 썼는지 생성형 AI가 썼는지 가려내는 한국어 과제입니다. 라벨은 글 전체에 붙어 있는데 평가는 문단별로 해서, 문서와 문단을 계층으로 나눠 모델링했습니다. 한국어에 맞춘 특징을 만들고, 트랜스포머와 부스팅 모델을 앙상블했습니다.
 
 `Transformers` · `RoBERTa` · `XGBoost` · `LightGBM` · `Korean NLP`
 
@@ -268,14 +268,14 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 > LLM을 실제 서비스에 붙이고 백엔드, 프런트엔드, 데이터베이스, 배포까지 연결한 프로젝트입니다.
 
 #### 🌏 [Wind Road: AI 맞춤형 여행 일정 생성 플랫폼](https://github.com/jinw00ch01/TravelAIPlatform)
-팀 프로젝트로 만든 서버리스 플랫폼입니다. 여행 스타일, 기간, 인원, 항공편, 숙소를 입력하면 AI가 실제 장소와 이동 시간을 따져 일정을 짜 줍니다. 항공편과 호텔 검색은 외부 API로 연동하고, 일정은 지도 위에 보여 주며 계정별로 저장합니다. 같은 백엔드를 쓰는 모바일 앱도 함께 만들었습니다.
+팀 프로젝트로 만든 서버리스 플랫폼입니다. 여행 스타일, 기간, 인원, 항공편, 숙소를 입력하면 AI가 실제 장소와 이동 시간을 따져 일정을 짜 줍니다. 항공편과 호텔은 외부 API로 검색하고, 일정은 지도 위에 보여 주며 계정별로 저장합니다. 같은 백엔드를 쓰는 모바일 앱도 함께 만들었습니다.
 
 [🎬 시연영상](https://youtu.be/RzQJm9uAX0c)
 
 `React` · `Tailwind CSS` · `AWS Lambda` · `API Gateway` · `DynamoDB` · `Cognito` · `Gemini API` · `Amadeus` · `Mapbox`
 
 #### 🚗 [BlackBox: 도로교통 규정 RAG 챗봇](https://github.com/jinw00ch01/BlackBox)
-도로교통 규정을 물어보면 찾아낸 근거와 함께 답하는 RAG 챗봇으로, 팀 프로젝트로 만들었습니다. Knowledge Base 검색 결과와 LLM 답변을 같이 돌려주는 API를 만들었고, API 서버는 서버리스 함수로 옮겼습니다.
+팀 프로젝트로 만든 RAG 챗봇입니다. 도로교통 규정을 물어보면 찾아낸 근거와 함께 답합니다. API는 Knowledge Base 검색 결과와 LLM 답변을 같이 돌려주고, API 서버는 서버리스 함수로 옮겼습니다.
 
 `FastAPI` · `AWS Bedrock Knowledge Base` · `AWS Lambda` · `React` · `Tailwind CSS`
 
@@ -295,11 +295,11 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 `Django REST Framework` · `Simple JWT` · `PostgreSQL` · `React + TypeScript` · `Render`
 
 #### 📚 [도서관 관리 시스템](https://github.com/jinw00ch01/Library)
-이용자와 직원이 각자 쓰는 화면을 갖춘 도서관 관리 시스템입니다. 도서 등록과 검색, 대출과 반납, 연체, 콘텐츠, 리뷰, 공급업체가 서로 얽힌 관계형 데이터 모델을 설계하고 화면까지 구현했습니다.
+이용자용 화면과 직원용 화면이 따로 있는 도서관 관리 시스템입니다. 도서 등록과 검색, 대출과 반납, 연체, 콘텐츠, 리뷰, 공급업체가 서로 얽힌 관계형 데이터 모델을 설계하고 화면까지 구현했습니다.
 
 `React` · `Ant Design` · `Node.js` · `Express` · `MySQL`
 
-그 외: [Spring Boot · Spring Security · JPA 기반 역할별 상품 관리](https://github.com/jinw00ch01/WebFrameWork2_Final_Subject)
+그 외: [Spring Boot · Spring Security · JPA로 만든 역할별 상품 관리](https://github.com/jinw00ch01/WebFrameWork2_Final_Subject)
 
 ### 📓 학습 기록
 
@@ -352,7 +352,7 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
 
 #### 🤖 [ALFRED：地铁站自主护送机器人](https://github.com/jinw00ch01/Rokey_4th_Alfred)
-在地铁站内把乘客送到目的地的多机器人护送系统。需要换楼层时，由那一层的机器人在电梯口接手，接力护送。机器人通过标记跟踪乘客，配合对方的步行速度行驶；巡逻中如果发现火灾、伤员或危险物，会进入应急处理并通知管理员。系统包括巡逻与护送行驶、基于深度相机的异常检测视觉、带视障模式且画面随机器人状态切换的多语言语音自助终端、在现场以外也能查看的监控后台和 3D 监控画面，以及连接 ROS 与 Web 的桥接模块。
+在地铁站内把乘客送到目的地的多机器人护送系统。需要换楼层时，由目标楼层的机器人在电梯口接手，接力护送。机器人通过标记跟踪乘客，配合对方的步行速度行驶；巡逻中如果发现火灾、伤员或危险物，会进入应急处理并通知管理员。系统包括巡逻与护送行驶、用深度相机发现异常的视觉模块、多语言语音自助终端、监控后台和 3D 监控画面，以及连接 ROS 与 Web 的桥接模块。自助终端带视障模式，画面会随机器人状态切换；监控后台和 3D 监控画面在现场以外也能查看。
 
 ↳ [原团队仓库](https://github.com/sungyu-sung/rokey_alfred)
 
@@ -495,7 +495,7 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
 
 #### 🤖 [ALFRED：地下鉄駅の自律走行エスコートロボット](https://github.com/jinw00ch01/Rokey_4th_Alfred)
-地下鉄駅で乗客を目的地まで送り届けるマルチロボットのエスコートシステムです。階をまたぐときは、エレベーターでその階のロボットが乗客を引き継ぐリレー方式で案内します。ロボットはマーカーで乗客を追いかけて歩く速さに合わせ、巡回中に火災や負傷者、危険物を見つけると緊急対応に入り、管理者に知らせます。巡回とエスコートの走行、深度カメラで異常を見つけるビジョン、視覚障害者モードを備えロボットの状態に応じて画面が切り替わる多言語の音声キオスク、現場の外からも見られる監視ダッシュボードと 3D 監視画面、ROS と Web をつなぐブリッジで構成されています。
+地下鉄駅で乗客を目的地まで送り届けるマルチロボットのエスコートシステムです。階をまたぐときは、移動先の階のロボットがエレベーターで乗客を引き継ぐリレー方式で案内します。ロボットはマーカーで乗客を追いかけて歩く速さに合わせ、巡回中に火災や負傷者、危険物を見つけると緊急対応に入り、管理者に知らせます。構成は、巡回とエスコートの走行、深度カメラで異常を見つけるビジョン、多言語の音声キオスク、監視ダッシュボードと 3D 監視画面、ROS と Web をつなぐブリッジです。キオスクには視覚障害者モードがあり、ロボットの状態に応じて画面が切り替わります。監視ダッシュボードと 3D 監視画面は現場の外からも見られます。
 
 ↳ [元のチームリポジトリ](https://github.com/sungyu-sung/rokey_alfred)
 
