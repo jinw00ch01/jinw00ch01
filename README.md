@@ -65,6 +65,11 @@ Several rovers start on procedurally generated Mars terrain with no map. They fi
 
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
 
+#### 🚒 [Hotdog_Mujoco: fire search and suppression simulation with a drone and two quadruped robots](https://github.com/jinw00ch01/Hotdog_Mujoco)
+A firefighting quadruped robot simulation built with MuJoCo and ROS 2, which I learned at the PinkLAB ROBOTWORLD 2026 seminar. In a high-rise building in downtown Seoul, a scout drone scans the glass facade to find the floors on fire. Two Unitree Go2 robots with water cannons split those floors, climb the emergency stairs, put out the fires, and report where people are. One policy trained with MuJoCo Warp and PPO handles walking and stair climbing. Fire, smoke, and people are found and ranged without a trained detector, using a segmentation render and ray casting. The robots avoid people who walk around or evacuate, and a Web HUD lets you pick the drone or either robot and start each one by hand.
+
+`MuJoCo` · `MuJoCo Warp` · `rsl_rl (PPO)` · `ROS 2 Jazzy` · `C++17` · `Python`
+
 #### 🤖 [ALFRED: autonomous escort robot for subway stations](https://github.com/jinw00ch01/Rokey_4th_Alfred)
 A multi-robot system that escorts passengers to their destination inside a subway station. Trips across floors work as a relay, with the robot on the next floor taking over at the elevator. The robot tracks the passenger with a marker and matches their walking pace. If it finds a fire, an injured person, or a hazardous object while on patrol, it switches to an emergency response and alerts staff. The system is made up of patrol and escort navigation, depth-camera vision for hazard detection, a multilingual voice kiosk, a monitoring dashboard with a 3D view, and a bridge between ROS and the web. The kiosk has a mode for visually impaired users and its screens change with the robot's state. The dashboard and 3D view can also be opened off site.
 
@@ -207,6 +212,11 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 ↳ [원본 팀 프로젝트](https://github.com/sungyu-sung/a-2_isaac)
 
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
+
+#### 🚒 [Hotdog_Mujoco: 드론과 사족보행 로봇 두 대의 화재 수색 · 진압 시뮬레이션](https://github.com/jinw00ch01/Hotdog_Mujoco)
+PinkLAB 로보월드 2026 세미나에서 배운 MuJoCo와 ROS 2로 만든 소방 사족보행 로봇 시뮬레이션입니다. 서울 도심의 고층 건물에서 정찰 드론이 유리 외벽을 훑어 불이 난 층을 찾고, 물대포를 단 Unitree Go2 두 대가 그 층을 나눠 맡아 비상계단으로 올라가 불을 끄고 사람의 위치를 알립니다. 걷기와 계단 오르기는 MuJoCo Warp와 PPO로 학습한 정책 하나가 맡고, 불과 연기, 사람은 학습한 모델 없이 세그멘테이션 렌더와 광선 투사로 찾아 거리를 잽니다. 로봇은 걸어 다니거나 대피하는 사람을 피해 움직이고, Web HUD에서 드론과 로봇을 골라 보며 하나씩 수동으로 개시할 수 있습니다.
+
+`MuJoCo` · `MuJoCo Warp` · `rsl_rl (PPO)` · `ROS 2 Jazzy` · `C++17` · `Python`
 
 #### 🤖 [ALFRED: 지하철 자율주행 에스코트 로봇](https://github.com/jinw00ch01/Rokey_4th_Alfred)
 지하철역에서 로봇 여러 대가 승객을 목적지까지 데려다주는 에스코트 시스템입니다. 층을 옮겨야 하면 도착하는 층의 로봇이 엘리베이터에서 승객을 이어받는 릴레이 방식으로 안내합니다. 로봇은 마커로 승객을 따라가며 걸음 속도에 맞춰 움직이고, 순찰 중 화재나 부상자, 위험물을 발견하면 비상 대응에 들어가 관리자에게 알립니다. 구성은 순찰·에스코트 주행, 깊이 카메라로 이상 상황을 찾는 비전, 다국어 음성 키오스크, 관제 대시보드와 3D 관제 화면, ROS와 웹을 잇는 브릿지입니다. 키오스크에는 시각장애인 모드가 있고 로봇 상태에 따라 화면이 바뀌며, 관제 대시보드와 3D 관제 화면은 현장 밖에서도 볼 수 있습니다.
@@ -351,6 +361,11 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
 
+#### 🚒 [Hotdog_Mujoco：无人机与两台四足机器人的火灾搜索与灭火仿真](https://github.com/jinw00ch01/Hotdog_Mujoco)
+用在 PinkLAB ROBOTWORLD 2026 研讨会上学到的 MuJoCo 和 ROS 2 制作的消防四足机器人仿真。在首尔市中心的一栋高层建筑中，侦察无人机扫描玻璃幕墙找出着火楼层，两台装有水炮的 Unitree Go2 分担这些楼层，沿疏散楼梯上楼灭火并报告人员位置。行走和爬楼梯由一个用 MuJoCo Warp 和 PPO 训练的策略完成；火、烟和人的发现与测距不依赖训练出来的模型，只用分割渲染和光线投射。机器人会避让走动和疏散的人，在 Web HUD 中可以分别选中无人机和机器人查看，并逐个手动启动。
+
+`MuJoCo` · `MuJoCo Warp` · `rsl_rl (PPO)` · `ROS 2 Jazzy` · `C++17` · `Python`
+
 #### 🤖 [ALFRED：地铁站自主护送机器人](https://github.com/jinw00ch01/Rokey_4th_Alfred)
 在地铁站内把乘客送到目的地的多机器人护送系统。需要换楼层时，由目标楼层的机器人在电梯口接手，接力护送。机器人通过标记跟踪乘客，配合对方的步行速度行驶；巡逻中如果发现火灾、伤员或危险物，会进入应急处理并通知管理员。系统包括巡逻与护送行驶、用深度相机发现异常的视觉模块、多语言语音自助终端、监控后台和 3D 监控画面，以及连接 ROS 与 Web 的桥接模块。自助终端带视障模式，画面会随机器人状态切换；监控后台和 3D 监控画面在现场以外也能查看。
 
@@ -494,6 +509,11 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 
 `ROS 2 Jazzy` · `NVIDIA Isaac Sim` · `PhysX` · `PyTorch (PPO)` · `YOLO`
 
+#### 🚒 [Hotdog_Mujoco：ドローンと四足歩行ロボット二台による火災捜索・消火シミュレーション](https://github.com/jinw00ch01/Hotdog_Mujoco)
+PinkLAB ROBOTWORLD 2026 セミナーで学んだ MuJoCo と ROS 2 で作った、消防四足歩行ロボットのシミュレーションです。ソウル都心の高層ビルで偵察ドローンがガラス外壁をスキャンして火災階を見つけ、放水砲を載せた Unitree Go2 二台がその階を分担し、非常階段を上って火を消し、人の位置を知らせます。歩行と階段の上り下りは MuJoCo Warp と PPO で学習した一つのポリシーが担い、火、煙、人は学習モデルを使わず、セグメンテーションレンダーとレイキャストで見つけて距離を測ります。ロボットは歩き回る人や避難する人を避けて進み、Web HUD ではドローンとロボットを選んで表示し、一つずつ手動で開始できます。
+
+`MuJoCo` · `MuJoCo Warp` · `rsl_rl (PPO)` · `ROS 2 Jazzy` · `C++17` · `Python`
+
 #### 🤖 [ALFRED：地下鉄駅の自律走行エスコートロボット](https://github.com/jinw00ch01/Rokey_4th_Alfred)
 地下鉄駅で乗客を目的地まで送り届けるマルチロボットのエスコートシステムです。階をまたぐときは、移動先の階のロボットがエレベーターで乗客を引き継ぐリレー方式で案内します。ロボットはマーカーで乗客を追いかけて歩く速さに合わせ、巡回中に火災や負傷者、危険物を見つけると緊急対応に入り、管理者に知らせます。構成は、巡回とエスコートの走行、深度カメラで異常を見つけるビジョン、多言語の音声キオスク、監視ダッシュボードと 3D 監視画面、ROS と Web をつなぐブリッジです。キオスクには視覚障害者モードがあり、ロボットの状態に応じて画面が切り替わります。監視ダッシュボードと 3D 監視画面は現場の外からも見られます。
 
@@ -604,6 +624,7 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
   <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
   <img src="https://img.shields.io/badge/Nav2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
   <img src="https://img.shields.io/badge/NVIDIA_Isaac_Sim-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
+  <img src="https://img.shields.io/badge/MuJoCo-0B5394?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Doosan_M0609-0067AC?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Intel_RealSense-0071C5?style=for-the-badge&logo=intel&logoColor=white" />
   <img src="https://img.shields.io/badge/TurtleBot4-22314E?style=for-the-badge&logo=ros&logoColor=white" />
