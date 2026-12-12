@@ -134,6 +134,15 @@ SECTORS = [
                      "在程序化生成的火星地形上，多台探测车不带地图出发，寻找矿物，用机械臂抓起装车，然后返回基地。我接手了这个团队项目并独自继续改进：把演示用的临时方案换成基于传感器的建图、只靠摩擦力的抓取，以及自己实现的 PPO 强化学习策略，再在与原版相同的条件下重新测量，确认了改进。"),
                  ja=("SuperDOGE：火星資源採取ローバーの自律ミッションスタック",
                      "手続き生成された火星の地形で、複数のローバーが地図なしで出発し、鉱物を探してロボットアームで積み込み、基地へ戻ります。チームプロジェクトを引き継いで、一人で改良を続けました。デモ用の間に合わせを、センサーによる地図作成、摩擦だけで持ち上げる把持、自分で実装した PPO 強化学習ポリシーに置き換え、元と同じ条件で測り直して改善を確かめています。")),
+            dict(emoji="🚒", repo=f"{USER}/Hotdog_Mujoco", tags="MuJoCo · MuJoCo Warp · rsl_rl (PPO) · ROS 2 Jazzy · C++17 · Python",
+                 ko=("Hotdog_Mujoco: 드론과 사족보행 로봇 두 대의 화재 수색 · 진압 시뮬레이션",
+                     "PinkLAB 로보월드 2026 세미나에서 배운 MuJoCo와 ROS 2로 만든 소방 사족보행 로봇 시뮬레이션입니다. 서울 도심의 고층 건물에서 정찰 드론이 유리 외벽을 훑어 불이 난 층을 찾고, 물대포를 단 Unitree Go2 두 대가 그 층을 나눠 맡아 비상계단으로 올라가 불을 끄고 사람의 위치를 알립니다. 걷기와 계단 오르기는 MuJoCo Warp와 PPO로 학습한 정책 하나가 맡고, 불과 연기, 사람은 학습한 모델 없이 세그멘테이션 렌더와 광선 투사로 찾아 거리를 잽니다. 로봇은 걸어 다니거나 대피하는 사람을 피해 움직이고, Web HUD에서 드론과 로봇을 골라 보며 하나씩 수동으로 개시할 수 있습니다."),
+                 en=("Hotdog_Mujoco: fire search and suppression simulation with a drone and two quadruped robots",
+                     "A firefighting quadruped robot simulation built with MuJoCo and ROS 2, which I learned at the PinkLAB ROBOTWORLD 2026 seminar. In a high-rise building in downtown Seoul, a scout drone scans the glass facade to find the floors on fire. Two Unitree Go2 robots with water cannons split those floors, climb the emergency stairs, put out the fires, and report where people are. One policy trained with MuJoCo Warp and PPO handles walking and stair climbing. Fire, smoke, and people are found and ranged without a trained detector, using a segmentation render and ray casting. The robots avoid people who walk around or evacuate, and a Web HUD lets you pick the drone or either robot and start each one by hand."),
+                 zh=("Hotdog_Mujoco：无人机与两台四足机器人的火灾搜索与灭火仿真",
+                     "用在 PinkLAB ROBOTWORLD 2026 研讨会上学到的 MuJoCo 和 ROS 2 制作的消防四足机器人仿真。在首尔市中心的一栋高层建筑中，侦察无人机扫描玻璃幕墙找出着火楼层，两台装有水炮的 Unitree Go2 分担这些楼层，沿疏散楼梯上楼灭火并报告人员位置。行走和爬楼梯由一个用 MuJoCo Warp 和 PPO 训练的策略完成；火、烟和人的发现与测距不依赖训练出来的模型，只用分割渲染和光线投射。机器人会避让走动和疏散的人，在 Web HUD 中可以分别选中无人机和机器人查看，并逐个手动启动。"),
+                 ja=("Hotdog_Mujoco：ドローンと四足歩行ロボット二台による火災捜索・消火シミュレーション",
+                     "PinkLAB ROBOTWORLD 2026 セミナーで学んだ MuJoCo と ROS 2 で作った、消防四足歩行ロボットのシミュレーションです。ソウル都心の高層ビルで偵察ドローンがガラス外壁をスキャンして火災階を見つけ、放水砲を載せた Unitree Go2 二台がその階を分担し、非常階段を上って火を消し、人の位置を知らせます。歩行と階段の上り下りは MuJoCo Warp と PPO で学習した一つのポリシーが担い、火、煙、人は学習モデルを使わず、セグメンテーションレンダーとレイキャストで見つけて距離を測ります。ロボットは歩き回る人や避難する人を避けて進み、Web HUD ではドローンとロボットを選んで表示し、一つずつ手動で開始できます。")),
             dict(emoji="🤖", repo=f"{USER}/Rokey_4th_Alfred", tags="ROS 2 · Nav2 / AMCL · YOLO · ArUco · rosbridge · WebSocket · WebRTC · React + TypeScript · Flask · Supabase",
                  extra=("sungyu-sung/rokey_alfred", {
                      "ko": "원본 팀 저장소",
@@ -322,7 +331,7 @@ STUDY = {
 
 STACK = [
     ({"ko": "🦿 Robotics & Simulation", "en": "🦿 Robotics & Simulation", "zh": "🦿 机器人与仿真", "ja": "🦿 ロボティクス & シミュレーション"}, "badges", [
-        ("ROS_2", "22314E", "ros"), ("Nav2", "22314E", "ros"), ("NVIDIA_Isaac_Sim", "76B900", "nvidia"),
+        ("ROS_2", "22314E", "ros"), ("Nav2", "22314E", "ros"), ("NVIDIA_Isaac_Sim", "76B900", "nvidia"), ("MuJoCo", "0B5394", ""),
         ("Doosan_M0609", "0067AC", ""), ("Intel_RealSense", "0071C5", "intel"), ("TurtleBot4", "22314E", "ros")]),
     ({"ko": "🧠 AI Models & APIs", "en": "🧠 AI Models & APIs", "zh": "🧠 AI 模型与 API", "ja": "🧠 AI モデル & API"}, "badges", [
         ("YOLO", "111F68", ""), ("Reinforcement_Learning_(PPO)", "EE4C2C", "pytorch"), ("Diffusion_·_LoRA", "7B61FF", ""),
