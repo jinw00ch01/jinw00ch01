@@ -50,7 +50,7 @@
 | TOEIC Speaking, Intermediate Mid 2 | YBM Korea TOEIC Committee | 2026.10.04 |
 | ADsP (Advanced Data Analytics Semi-Professional) | Korea Data Agency (K-DATA) | 2024.09.06 |
 
-You can view the certificates, with personal details hidden, on my [portfolio website](https://jinw00ch01.com/en#certifications).
+You can view the certificates on my [portfolio website](https://jinw00ch01.com/en#certifications).
 
 ## 📌 Featured Projects
 
@@ -208,7 +208,7 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 | TOEIC Speaking IM2 | YBM 한국TOEIC위원회 | 2026.10.04 |
 | 데이터분석준전문가(ADsP) | 한국데이터산업진흥원 | 2024.09.06 |
 
-개인정보를 가린 증명서는 [포트폴리오 사이트](https://jinw00ch01.com/ko#certifications)에서 볼 수 있습니다.
+증명서는 [포트폴리오 사이트](https://jinw00ch01.com/ko#certifications)에서 볼 수 있습니다.
 
 ## 📌 주요 프로젝트
 
@@ -366,7 +366,7 @@ PinkLAB 로보월드 2026 세미나에서 배운 MuJoCo와 ROS 2로 만든 소�
 | TOEIC Speaking IM2 | YBM 韩国 TOEIC 委员会 | 2026.10.04 |
 | 数据分析准专家（ADsP） | 韩国数据产业振兴院 | 2024.09.06 |
 
-遮盖个人信息后的证书可以在[作品集网站](https://jinw00ch01.com/zh#certifications)查看。
+证书可以在[作品集网站](https://jinw00ch01.com/zh#certifications)查看。
 
 ## 📌 主要项目
 
@@ -524,7 +524,7 @@ PinkLAB 로보월드 2026 세미나에서 배운 MuJoCo와 ROS 2로 만든 소�
 | TOEIC Speaking IM2 | YBM 韓国 TOEIC 委員会 | 2026.10.04 |
 | データ分析準専門家（ADsP） | 韓国データ産業振興院 | 2024.09.06 |
 
-個人情報を隠した証明書は[ポートフォリオサイト](https://jinw00ch01.com/ja#certifications)で確認できます。
+証明書は[ポートフォリオサイト](https://jinw00ch01.com/ja#certifications)で確認できます。
 
 ## 📌 主なプロジェクト
 

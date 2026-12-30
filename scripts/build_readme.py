@@ -78,10 +78,10 @@ T = {
     },
     # {url} 에는 포트폴리오 홈의 자격증 코너 주소가 들어간다.
     "certs_note": {
-        "ko": "개인정보를 가린 증명서는 [포트폴리오 사이트]({url})에서 볼 수 있습니다.",
-        "en": "You can view the certificates, with personal details hidden, on my [portfolio website]({url}).",
-        "zh": "遮盖个人信息后的证书可以在[作品集网站]({url})查看。",
-        "ja": "個人情報を隠した証明書は[ポートフォリオサイト]({url})で確認できます。",
+        "ko": "증명서는 [포트폴리오 사이트]({url})에서 볼 수 있습니다.",
+        "en": "You can view the certificates on my [portfolio website]({url}).",
+        "zh": "证书可以在[作品集网站]({url})查看。",
+        "ja": "証明書は[ポートフォリオサイト]({url})で確認できます。",
     },
     "projects_h": {"ko": "📌 주요 프로젝트", "en": "📌 Featured Projects", "zh": "📌 主要项目", "ja": "📌 主なプロジェクト"},
     "more": {"ko": "그 외", "en": "Also", "zh": "其他", "ja": "そのほか"},
