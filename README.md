@@ -42,6 +42,16 @@
 - 🌐 I've built LLM services and web apps end to end, from the backend through deployment.
 - 🎓 Education: Computer Engineering, Hansung University
 
+## 📜 Certifications
+
+| Name | Issued by | Date |
+|---|---|---|
+| Engineer Information Processing | Human Resources Development Service of Korea | 2026.12.18 |
+| TOEIC Speaking, Intermediate Mid 2 | YBM Korea TOEIC Committee | 2026.10.04 |
+| ADsP (Advanced Data Analytics Semi-Professional) | Korea Data Agency (K-DATA) | 2024.09.06 |
+
+You can view the certificates, with personal details hidden, on my [portfolio website](https://jinw00ch01.com/en#certifications).
+
 ## 📌 Featured Projects
 
 ### 🦾 Physical AI · Robotics
@@ -189,6 +199,16 @@ Also: [Role-based product management with Spring Boot, Spring Security, and JPA]
 - 🏆 영상, 이미지, 텍스트, 정형 데이터를 다루는 AI 경진대회에 꾸준히 나가면서 모델링과 실험 운영을 익혔습니다.
 - 🌐 LLM 서비스와 웹 앱을 백엔드부터 배포까지 직접 만들어 봤습니다.
 - 🎓 학력: 한성대학교 컴퓨터공학과
+
+## 📜 자격증 · 어학
+
+| 이름 | 시행처 | 취득일 |
+|---|---|---|
+| 정보처리기사 | 한국산업인력공단 | 2026.12.18 |
+| TOEIC Speaking IM2 | YBM 한국TOEIC위원회 | 2026.10.04 |
+| 데이터분석준전문가(ADsP) | 한국데이터산업진흥원 | 2024.09.06 |
+
+개인정보를 가린 증명서는 [포트폴리오 사이트](https://jinw00ch01.com/ko#certifications)에서 볼 수 있습니다.
 
 ## 📌 주요 프로젝트
 
@@ -338,6 +358,16 @@ PinkLAB 로보월드 2026 세미나에서 배운 MuJoCo와 ROS 2로 만든 소�
 - 🌐 我做过 LLM 服务和 Web 应用，从后端到部署都是自己完成的。
 - 🎓 学历：汉城大学 计算机工程系
 
+## 📜 证书 · 语言
+
+| 名称 | 颁发机构 | 取得日期 |
+|---|---|---|
+| 信息处理技师（韩国国家技术资格） | 韩国产业人力公团 | 2026.12.18 |
+| TOEIC Speaking IM2 | YBM 韩国 TOEIC 委员会 | 2026.10.04 |
+| 数据分析准专家（ADsP） | 韩国数据产业振兴院 | 2024.09.06 |
+
+遮盖个人信息后的证书可以在[作品集网站](https://jinw00ch01.com/zh#certifications)查看。
+
 ## 📌 主要项目
 
 ### 🦾 Physical AI · 机器人
@@ -485,6 +515,16 @@ PinkLAB 로보월드 2026 세미나에서 배운 MuJoCo와 ROS 2로 만든 소�
 - 🏆 動画・画像・テキスト・表形式データの AI コンペに継続して参加し、モデリングと実験の回し方を身につけてきました。
 - 🌐 LLM サービスや Web アプリを、バックエンドからデプロイまで自分で手がけた経験があります。
 - 🎓 学歴：漢城大学 コンピュータ工学科
+
+## 📜 資格 · 語学
+
+| 名称 | 実施機関 | 取得日 |
+|---|---|---|
+| 情報処理技師（韓国国家技術資格） | 韓国産業人力公団 | 2026.12.18 |
+| TOEIC Speaking IM2 | YBM 韓国 TOEIC 委員会 | 2026.10.04 |
+| データ分析準専門家（ADsP） | 韓国データ産業振興院 | 2024.09.06 |
+
+個人情報を隠した証明書は[ポートフォリオサイト](https://jinw00ch01.com/ja#certifications)で確認できます。
 
 ## 📌 主なプロジェクト
 

@@ -69,6 +69,20 @@ T = {
             "🎓 学歴：漢城大学 コンピュータ工学科",
         ],
     },
+    "certs_h": {"ko": "📜 자격증 · 어학", "en": "📜 Certifications", "zh": "📜 证书 · 语言", "ja": "📜 資格 · 語学"},
+    "certs_cols": {
+        "ko": ["이름", "시행처", "취득일"],
+        "en": ["Name", "Issued by", "Date"],
+        "zh": ["名称", "颁发机构", "取得日期"],
+        "ja": ["名称", "実施機関", "取得日"],
+    },
+    # {url} 에는 포트폴리오 홈의 자격증 코너 주소가 들어간다.
+    "certs_note": {
+        "ko": "개인정보를 가린 증명서는 [포트폴리오 사이트]({url})에서 볼 수 있습니다.",
+        "en": "You can view the certificates, with personal details hidden, on my [portfolio website]({url}).",
+        "zh": "遮盖个人信息后的证书可以在[作品集网站]({url})查看。",
+        "ja": "個人情報を隠した証明書は[ポートフォリオサイト]({url})で確認できます。",
+    },
     "projects_h": {"ko": "📌 주요 프로젝트", "en": "📌 Featured Projects", "zh": "📌 主要项目", "ja": "📌 主なプロジェクト"},
     "more": {"ko": "그 외", "en": "Also", "zh": "其他", "ja": "そのほか"},
     "colon": {"ko": ": ", "en": ": ", "zh": "：", "ja": "："},
@@ -89,6 +103,56 @@ T = {
         "ja": "一緒に学んだり何かを作ったりしたい方は、いつでもご連絡ください。Feel free to connect! 🙌",
     },
 }
+
+# 자격증과 어학 성적. 최근에 받은 것부터 적는다.
+# 이름과 기관은 포트폴리오의 content/profile.json, content/translations/*/profile.json 의 certifications 와 같게 둔다.
+CERTS = [
+    {
+        "date": "2026.12.18",
+        "name": {
+            "ko": "정보처리기사",
+            "en": "Engineer Information Processing",
+            "zh": "信息处理技师（韩国国家技术资格）",
+            "ja": "情報処理技師（韓国国家技術資格）",
+        },
+        "issuer": {
+            "ko": "한국산업인력공단",
+            "en": "Human Resources Development Service of Korea",
+            "zh": "韩国产业人力公团",
+            "ja": "韓国産業人力公団",
+        },
+    },
+    {
+        "date": "2026.10.04",
+        "name": {
+            "ko": "TOEIC Speaking IM2",
+            "en": "TOEIC Speaking, Intermediate Mid 2",
+            "zh": "TOEIC Speaking IM2",
+            "ja": "TOEIC Speaking IM2",
+        },
+        "issuer": {
+            "ko": "YBM 한국TOEIC위원회",
+            "en": "YBM Korea TOEIC Committee",
+            "zh": "YBM 韩国 TOEIC 委员会",
+            "ja": "YBM 韓国 TOEIC 委員会",
+        },
+    },
+    {
+        "date": "2024.09.06",
+        "name": {
+            "ko": "데이터분석준전문가(ADsP)",
+            "en": "ADsP (Advanced Data Analytics Semi-Professional)",
+            "zh": "数据分析准专家（ADsP）",
+            "ja": "データ分析準専門家（ADsP）",
+        },
+        "issuer": {
+            "ko": "한국데이터산업진흥원",
+            "en": "Korea Data Agency (K-DATA)",
+            "zh": "韩国数据产业振兴院",
+            "ja": "韓国データ産業振興院",
+        },
+    },
+]
 
 # 섹터: (제목, 한 줄 소개, 프로젝트 카드 목록, 짧은 목록)
 # 카드: emoji, repo(owner/name), tags, 언어별 (제목, 설명), extra(선택)
@@ -465,6 +529,10 @@ def lang_block(lang):
         o += [banner(lang), ""]
     o += [f"## {T['about_h'][lang]}", ""]
     o += [f"- {line}" for line in T["about"][lang]]
+    o += ["", f"## {T['certs_h'][lang]}", ""]
+    o += ["| " + " | ".join(T["certs_cols"][lang]) + " |", "|---|---|---|"]
+    o += [f"| {c['name'][lang]} | {c['issuer'][lang]} | {c['date']} |" for c in CERTS]
+    o += ["", T["certs_note"][lang].format(url=f"{PORTFOLIO_URL}/{lang}#certifications")]
     o += ["", f"## {T['projects_h'][lang]}", ""]
     for sec in SECTORS:
         o += [f"### {sec['title'][lang]}", "", f"> {sec['lead'][lang]}", ""]
